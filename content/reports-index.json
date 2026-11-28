@@ -1,5 +1,77 @@
 [
   {
+    "id": "2026-11-29-crypto-ja",
+    "date": "2026-11-29 01:40",
+    "title": "[BTC/USD] DOWN: USDT供給不足とMA20下方乖離が示す反発売り優位",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "DOWN",
+    "recommended_broker": "bitflyer",
+    "excerpt": "BTCはMA20を約7.8%下回り、RSI32.4の弱気圏。USDT供給成長の欠如とAI安全保障報道が上値を抑えるため、反発売りを主戦術とする。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-11-29-crypto-en",
+    "date": "2026-11-29 01:40",
+    "title": "[BTC/USD] DOWN: Price Below MA20 Amid USDT Liquidity Concerns and CZ Legal Overhang",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "DOWN",
+    "recommended_broker": "bybit",
+    "excerpt": "BTC/USD below MA20 with RSI-14 at 32.4; USDT supply concerns and CZ legal overhang weigh on near-term price action.",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
+    "id": "2026-11-29-stocks-ja",
+    "date": "2026-11-29 01:39",
+    "title": "[S&P 500] FLAT: MA20割れと11月末の需給リスクを織り込み、7402回復まで戻り売り優位の二段構えを推奨",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "FLAT",
+    "recommended_broker": "",
+    "excerpt": "S&P 500はMA20を1.41%下回り、RSI47.36と中立圏で下げ余地は限定的。11月末の需給と連邦利上げ観測が上値を抑えるため、7402回復までは戻り売り、7260維持下は押し目買いとする二段構えを提示する。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-11-29-stocks-en",
+    "date": "2026-11-29 01:39",
+    "title": "[S&P 500] DOWN: Price Breaks Below MA20 as Fed Hike Fears Intensify",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "DOWN",
+    "recommended_broker": "",
+    "excerpt": "Index breaches MA20 support as November drawdown approaches 2008 extremes; tactical short bias favored with defined risk.",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
+    "id": "2026-11-29-fx-ja",
+    "date": "2026-11-29 01:37",
+    "title": "[USD/JPY] UP: リスクオンと金利差拡大を背景にMA20上支えの押し目買いを推奨",
+    "genre": "FX",
+    "target_pair": "USD/JPY",
+    "prediction_direction": "UP",
+    "recommended_broker": "dmm-fx",
+    "excerpt": "米国株式の強含みとリスクオン環境を背景に、USD/JPYはMA20付近を支持線に上げ傾向を維持。テクニカルは買い優位ながら、地政学リスクと貿易赤字拡大を上値抑制要因として織り込む。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-11-29-fx-en",
+    "date": "2026-11-29 01:37",
+    "title": "Tactical Intelligence: USD/JPY Positioning for Growth Phase",
+    "genre": "FX",
+    "target_pair": "USD/JPY",
+    "prediction_direction": "UP",
+    "recommended_broker": "xm-trading",
+    "excerpt": "Today's AI analysis outlines the execution plan for USD/JPY around Price 159.51, RSI(68.39), and MA20(159.00).",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
     "id": "2026-11-28-crypto-ja",
     "date": "2026-11-28 15:14",
     "title": "警戒アラート：BTC/USDの構造的変化と下落リスクの徹底検証",
@@ -80,7 +152,7 @@
     "prediction_direction": "DOWN",
     "recommended_broker": "bitflyer",
     "excerpt": "BTCはMA20を大幅に割り込み、RSIが26.6まで低下。機関売りと規制懸念で短期下値模索が続く。",
-    "result": "PENDING",
+    "result": "HIT",
     "locale": "ja"
   },
   {
@@ -92,7 +164,7 @@
     "prediction_direction": "UP",
     "recommended_broker": "bybit",
     "excerpt": "BTC oversold below MA20; capitulation signals and regulatory working group support tactical bounce toward 65,996.",
-    "result": "PENDING",
+    "result": "HIT",
     "locale": "en"
   },
   {
@@ -104,7 +176,7 @@
     "prediction_direction": "DOWN",
     "recommended_broker": "",
     "excerpt": "S&P 500は現在7182.78でMA20の7423.12を下回り、短期トレンドは弱気圏に位置する。RSI(14)は43.95で売られすぎを示唆せず、下押し余地を残す。マクロ不透明感と投機筋の調整売りを考慮し、売り方向の戦略を提示する。本レポートは機関投資家向けの戦術的見解であり、個別の投資勧誘を意図しない。",
-    "result": "PENDING",
+    "result": "HIT",
     "locale": "ja"
   },
   {
@@ -116,7 +188,7 @@
     "prediction_direction": "DOWN",
     "recommended_broker": "Goldman Sachs Execution & Clearing",
     "excerpt": "S&P 500 breaches below MA20 with RSI near 44; technicals favor near-term downside before mean-reversion tests.",
-    "result": "PENDING",
+    "result": "HIT",
     "locale": "en"
   },
   {

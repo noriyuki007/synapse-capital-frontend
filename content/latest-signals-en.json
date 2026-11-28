@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "[USD/JPY] UP: Risk-On Flows Propel Pair Above MA20 as Yield Support Holds",
-    "date": "2026-11-28 15:10",
+    "title": "Tactical Intelligence: USD/JPY Positioning for Growth Phase",
+    "date": "2026-11-29 01:37",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "tldr_points": [
-      "USD/JPY trades at 159.515, firmly above the 20-day MA (158.997) with RSI at 68.4 signaling sustained bullish momentum",
-      "Risk-on backdrop driven by S&P 500 best week since April 2025 and tech-led rally undermines JPY safe-haven demand",
-      "Key resistance at 160.00 psychological level; pullbacks toward MA20 offer tactical long opportunities with defined risk"
+      "Interest Correlation (Approx): -0.00 (Negative)",
+      "Technical: Driven by Price 159.51 vs MA20 159.00",
+      "Liquidity: Targets based on Upper Band 160.40 / Lower Band 157.60 / Recent High 160.18 / Recent Low 157.42"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "USD/JPY extends gains above MA20 as risk-on equity flows dominate; tactical longs favored on dips toward 159.00 with 160.00 target.",
+    "excerpt": "Today's AI analysis outlines the execution plan for USD/JPY around Price 159.51, RSI(68.39), and MA20(159.00).",
     "pair": "USD/JPY",
-    "status": "BUY",
-    "comment": "Risk-on equity flows and yield support favor upside; MA20 dip-buy offers asymmetric risk-reward",
-    "entry": "159.05",
-    "tp": "160.00",
-    "sl": "158.60",
-    "reliability": "HIGH"
-  },
-  "STOCKS": {
-    "title": "S&P 500 Framework: Analyzing Liquidity Zones in Consolidation",
-    "date": "2026-11-28 15:12",
-    "genre": "STOCKS",
-    "target_pair": "S&P 500",
-    "prediction_direction": "FLAT",
-    "recommended_broker": "",
-    "tldr_points": [
-      "Interest Correlation (Approx): 0.41 (Positive)",
-      "Technical: Driven by Price 7297.49 vs MA20 7401.97",
-      "Liquidity: Targets based on Upper Band 7796.31 / Lower Band 7007.64 / Recent High 7715.57 / Recent Low 6882.66"
-    ],
-    "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "Today's AI analysis outlines the execution plan for S&P 500 around Price 7297.49, RSI(47.36), and MA20(7401.97).",
-    "pair": "S&P 500",
     "status": "NEUTRAL",
-    "comment": "Today's AI analysis outlines the execution plan for S&P 500 around Price 7297.49, RSI(47.36), and MA20(7401.97).",
+    "comment": "Today's AI analysis outlines the execution plan for USD/JPY around Price 159.51, RSI(68.39), and MA20(159.00).",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
+  "STOCKS": {
+    "title": "[S&P 500] DOWN: Price Breaks Below MA20 as Fed Hike Fears Intensify",
+    "date": "2026-11-29 01:39",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "DOWN",
+    "recommended_broker": "",
+    "tldr_points": [
+      "S&P 500 trades 1.4% below MA20 at 7297.49, confirming near-term bearish structure",
+      "RSI-14 at 47.36 shows fading momentum but insufficient overshoot for mean reversion",
+      "November selloff severity rivals 2008, with Fed hike rhetoric and Nvidia Capitol Hill testimony adding headline risk"
+    ],
+    "chart_image": "/images/market-analysis-stocks.png",
+    "excerpt": "Index breaches MA20 support as November drawdown approaches 2008 extremes; tactical short bias favored with defined risk.",
+    "pair": "S&P 500",
+    "status": "SELL",
+    "comment": "Price below MA20 with bearish momentum divergence; rate pressure and historic November weakness support downside continuation.",
+    "entry": "7390",
+    "tp": "7250",
+    "sl": "7425",
+    "reliability": "MEDIUM"
+  },
   "CRYPTO": {
-    "title": "[BTC/USD] UP: Oversold BTC Rebound Faces MA20 Resistance as USDT Liquidity Recovers",
-    "date": "2026-11-28 15:14",
+    "title": "[BTC/USD] DOWN: Price Below MA20 Amid USDT Liquidity Concerns and CZ Legal Overhang",
+    "date": "2026-11-29 01:40",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
-    "prediction_direction": "UP",
+    "prediction_direction": "DOWN",
     "recommended_broker": "bybit",
     "tldr_points": [
-      "BTC/USD recovery tone remains fragile as RSI(14) hits oversold; MA20 at 65136.045 acts key resistance.",
-      "USDT supply growth and Tether accumulation underpin liquidity; AI security threat remains unproven.",
-      "Tactical bias favors long toward MA20 with strict risk control."
+      "BTC trades at 59376.82 below the MA20 of 64385.09 with RSI-14 at 32.40 signaling bearish momentum",
+      "USDT supply growth is cited as a prerequisite for recovery, while CZ legal developments add headline risk",
+      "Tether’s Bitdeer stake and unproven AI security fears create mixed but net-negative fundamental backdrop"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "BTC/USD shows oversold recovery setup as USDT liquidity steadies; bias long toward 65,136 resistance.",
+    "excerpt": "BTC/USD below MA20 with RSI-14 at 32.4; USDT supply concerns and CZ legal overhang weigh on near-term price action.",
     "pair": "BTC/USD",
-    "status": "BUY",
-    "comment": "BTC/USD recovery setup remains long-biased toward MA20 while oversold RSI and USDT liquidity stabilize.",
-    "entry": "59677.65",
-    "tp": "65136.05",
-    "sl": "58200.00",
+    "status": "NEUTRAL",
+    "comment": "BTC/USD below MA20 with RSI-14 at 32.4; USDT supply concerns and CZ legal overhang weigh on near-term price action.",
+    "entry": "---",
+    "tp": "---",
+    "sl": "---",
     "reliability": "MEDIUM"
   }
 }
