@@ -1,5 +1,77 @@
 [
   {
+    "id": "2026-12-01-crypto-ja",
+    "date": "2026-12-01 05:53",
+    "title": "警戒アラート：BTC/USDの構造的変化と下落リスクの徹底検証",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "DOWN",
+    "recommended_broker": "bitflyer",
+    "excerpt": "本日のAI解析では、BTC/USDの現在価格 58275.02、RSI(26.91)、MA20(62846.88)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-01-crypto-en",
+    "date": "2026-12-01 05:53",
+    "title": "BTC/USD Strategy: Defense and Risk Mitigation in Downtrend",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "DOWN",
+    "recommended_broker": "bybit",
+    "excerpt": "Today's AI analysis outlines the execution plan for BTC/USD around Price 58275.02, RSI(26.91), and MA20(62846.88).",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
+    "id": "2026-12-01-stocks-ja",
+    "date": "2026-12-01 05:49",
+    "title": "警戒アラート：S&P 500の構造的変化と下落リスクの徹底検証",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "DOWN",
+    "recommended_broker": "",
+    "excerpt": "本日のAI解析では、S&P 500の現在価格 7354.25、RSI(42.96)、MA20(7390.68)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-01-stocks-en",
+    "date": "2026-12-01 05:49",
+    "title": "S&P 500 Strategy: Defense and Risk Mitigation in Downtrend",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "DOWN",
+    "recommended_broker": "",
+    "excerpt": "Today's AI analysis outlines the execution plan for S&P 500 around Price 7354.25, RSI(42.96), and MA20(7390.68).",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
+    "id": "2026-12-01-fx-ja",
+    "date": "2026-12-01 05:47",
+    "title": "[USD/JPY] UP: MA20支持と米金利優位の維持で押し目買い優位",
+    "genre": "FX",
+    "target_pair": "USD/JPY",
+    "prediction_direction": "UP",
+    "recommended_broker": "dmm-fx",
+    "excerpt": "USD/JPYは159.58でMA20を上抜け維持。RSI68.9の過熱感は残るが、ドル高基調と金利差が支える。159.00近辺の押し目買いを主戦略とし、TP160.50、SL158.45でリスクを限定する。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-01-fx-en",
+    "date": "2026-12-01 05:47",
+    "title": "[USD/JPY] UP: AI Detects Momentum Above MA20 Amid Mixed Risk Cues",
+    "genre": "FX",
+    "target_pair": "USD/JPY",
+    "prediction_direction": "UP",
+    "recommended_broker": "xm-trading",
+    "excerpt": "USD/JPY trades above MA20 with RSI 68.9 bullish; overbought caution as Iran tension, US jobs loom.",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
     "id": "2026-11-30-crypto-ja",
     "date": "2026-11-30 15:09",
     "title": "[BTC/USD] DOWN: 超売リバウンドはMA20抵抗で限定的、資本のAIシフトとセンチメント悪化が下押し",
@@ -80,7 +152,7 @@
     "prediction_direction": "DOWN",
     "recommended_broker": "bitflyer",
     "excerpt": "BTCはMA20を約7.8%下回り、RSI32.34で戻り売り優位。USDT供給成長の欠如とWLFI急落がリスク選好を抑制。反発は60,000〜61,500で売り、57,000を目標とする。",
-    "result": "PENDING",
+    "result": "HIT",
     "locale": "ja"
   },
   {
@@ -92,7 +164,7 @@
     "prediction_direction": "DOWN",
     "recommended_broker": "bybit",
     "excerpt": "BTC/USD holds below MA20 as USDT supply stagnation caps recovery; oversold RSI offers only limited contrarian bounce scope.",
-    "result": "PENDING",
+    "result": "HIT",
     "locale": "en"
   },
   {
@@ -104,7 +176,7 @@
     "prediction_direction": "DOWN",
     "recommended_broker": "",
     "excerpt": "S&P 500はMA20を下回り、RSIは47台で中立ながら弱含み。利益確定リスクと慎重な報道トーンを踏まえ、MA20下方での戻り売りを優先する。",
-    "result": "PENDING",
+    "result": "MISS",
     "locale": "ja"
   },
   {
@@ -116,7 +188,7 @@
     "prediction_direction": "UP",
     "recommended_broker": "",
     "excerpt": "S&P 500 tests MA20 recovery zone while RSI stays neutral; fundamentals await AI catalyst clarity.",
-    "result": "PENDING",
+    "result": "MISS",
     "locale": "en"
   },
   {
@@ -128,7 +200,7 @@
     "prediction_direction": "UP",
     "recommended_broker": "dmm-fx",
     "excerpt": "米株の週次大幅高とテク主導の高値更新がリスク選好を再供給。159.51はMA20（158.99）上方、RSI68.4と過熱手前だが、押し目買い優位の構造は維持。159.00割れで戦略は無効化。",
-    "result": "PENDING",
+    "result": "HIT",
     "locale": "ja"
   },
   {
@@ -140,7 +212,7 @@
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "excerpt": "USD/JPY poised upward as MA20 support aligns with bullish fundamentals and strong RSI, targeting 161.00.",
-    "result": "PENDING",
+    "result": "HIT",
     "locale": "en"
   },
   {
