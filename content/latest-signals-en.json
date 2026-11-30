@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "[USD/JPY] UP: AI Analysis Detects MA20 Support as Risk-On Flows Favor Buyers",
-    "date": "2026-11-30 01:43",
+    "title": "[USD/JPY] UP: AI Detects Support at MA20 as Fundamentals Turn Bullish",
+    "date": "2026-11-30 15:00",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "tldr_points": [
-      "Price remains above MA20 with positive momentum",
-      "Risk-on technology-led equity strength supports USD/JPY",
-      "Wider goods-trade deficit limits upside but does not reverse the near-term trend"
+      "Price above MA20 with bullish RSI momentum",
+      "Fundamental risk-on bias from crypto and IPO data supports upside",
+      "MA20 at 158.996 acting as key technical support"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "USD/JPY remains above MA20 as risk-on tech flows and a wider trade deficit keep buyers in control, targeting 160.25.",
+    "excerpt": "USD/JPY trades above MA20 at 159.50 with RSI 68.28 signaling bullish momentum yet facing 160.00 resistance",
     "pair": "USD/JPY",
-    "status": "BUY",
-    "comment": "Price remains above MA20 with bullish momentum, favoring tactical longs on dips.",
-    "entry": "159.35",
-    "tp": "160.25",
-    "sl": "158.85",
+    "status": "NEUTRAL",
+    "comment": "USD/JPY trades above MA20 at 159.50 with RSI 68.28 signaling bullish momentum yet facing 160.00 resistance",
+    "entry": "---",
+    "tp": "---",
+    "sl": "---",
     "reliability": "MEDIUM"
   },
   "STOCKS": {
-    "title": "[S&P 500] FLAT: Price Below MA20 Amid Mixed AI Catalysts and Corrective Structure",
-    "date": "2026-11-30 01:44",
+    "title": "[S&P 500] DOWN: Price Below MA20 Amid Nvidia Concentration Risk and Sector Rotation",
+    "date": "2026-11-30 15:07",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
-    "prediction_direction": "FLAT",
+    "prediction_direction": "DOWN",
     "recommended_broker": "",
     "tldr_points": [
-      "S&P 500 trades at 7297.49, below the 20-day moving average of 7401.97, with RSI-14 at 47.36 signaling neutral momentum.",
-      "RBC Capital Markets' 8,050 twelve-month target and AI-led year-end rally forecasts provide fundamental upside bias.",
-      "The first correction since 2025 implies mean-reversion risk; immediate resistance is the MA20, with support clustered near prior lows."
+      "S&P 500 at 7297.49 trades below MA20 of 7401.97, confirming near-term bearish structure",
+      "RSI-14 at 47.36 signals neutral momentum with downside bias ahead of macro catalysts",
+      "Nvidia concentration and Capitol Hill testimony elevate idiosyncratic risk for cap-weighted index"
     ],
     "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "S&P 500 hovers below MA20 with neutral RSI; tactical bias remains flat as AI catalysts offset corrective technical pressure.",
+    "excerpt": "S&P 500 tests support below MA20 as tech concentration and rate sensitivity elevate near-term downside risk.",
     "pair": "S&P 500",
     "status": "NEUTRAL",
-    "comment": "S&P 500 hovers below MA20 with neutral RSI; tactical bias remains flat as AI catalysts offset corrective technical pressure.",
+    "comment": "S&P 500 tests support below MA20 as tech concentration and rate sensitivity elevate near-term downside risk.",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
   "CRYPTO": {
-    "title": "[BTC/USD] DOWN: Oversold RSI Fails to Offset Broken Trend Structure & USDT Supply Concerns",
-    "date": "2026-11-30 01:47",
+    "title": "[BTC/USD] UP: Oversold RSI and MA20 Discount Signal Mean-Reversion Bias Amid Stablecoin Overhang",
+    "date": "2026-11-30 15:09",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
-    "prediction_direction": "DOWN",
+    "prediction_direction": "UP",
     "recommended_broker": "bybit",
     "tldr_points": [
-      "Price trades 5.7% below declining MA20 with RSI at 29.5 signaling oversold but not yet reversing",
-      "CryptoQuant flags stagnant USDT supply growth as structural headwind for BTC recovery",
-      "Key support at 58,500 aligns with 0.618 Fib retracement; break targets 55,000"
+      "BTC trades 5.8% below the 20-day moving average with RSI-14 at 29.4, signaling deeply oversold conditions.",
+      "Tether stakeholder disclosure and CZ-related legal overhang add idiosyncratic risk but do not alter on-chain liquidity.",
+      "A tactical long toward MA20 at 63,618.50 with a stop below 57,000 offers defined risk-reward."
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "BTC/USD remains structurally bearish below MA20 despite oversold RSI; USDT supply stagnation undermines liquidity thesis.",
+    "excerpt": "BTC/USD is oversold near 59,946; stablecoin and CZ headlines weigh on sentiment, bias favors a bounce toward MA20.",
     "pair": "BTC/USD",
-    "status": "SELL",
-    "comment": "Bear trend intact below MA20; oversold RSI unconfirmed; USDT supply stagnation removes liquidity bid.",
-    "entry": "61750.00",
-    "tp": "58500.00",
-    "sl": "63850.00",
-    "reliability": "HIGH"
+    "status": "BUY",
+    "comment": "RSI-14 at 29.4 and price discount to MA20 signal oversold mean-reversion despite stablecoin and regulatory overhang.",
+    "entry": "59946.71",
+    "tp": "63618.50",
+    "sl": "57000.00",
+    "reliability": "MEDIUM"
   }
 }
