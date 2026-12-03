@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "[USD/JPY] UP: AI Flags MA20 Support as USD Demand Firms",
-    "date": "2026-12-02 22:31",
+    "title": "[USD/JPY] UP: AI Detects Support at MA20 as Fundamentals Turn Bullish",
+    "date": "2026-12-04 02:47",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "tldr_points": [
-      "USD/JPY holds above MA20 with bullish momentum",
-      "Fed rate hike risk repricing supports USD",
-      "Dip toward 159.22 offers tactical entry"
+      "US factory orders and ISM services PMI beat estimates, supporting USD strength",
+      "Price reclaims key swing support above the 20-day moving average",
+      "RSI-14 at 62.7 indicates bullish momentum without overbought extension"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "USD/JPY holds above MA20 as firm USD and Fed hike risk favor upside; tactical dip buy watch.",
+    "excerpt": "USDJPY rebounds above MA20 on strong US services and factory data; tactical long bias with defined risk parameters.",
     "pair": "USD/JPY",
     "status": "BUY",
-    "comment": "USD demand firming while price holds above MA20, favoring upside continuation.",
-    "entry": "159.35",
-    "tp": "161.90",
-    "sl": "158.80",
+    "comment": "Strong US data and technical reclamation of MA20 support a bullish bias for USD/JPY.",
+    "entry": "160.50",
+    "tp": "162.50",
+    "sl": "159.30",
     "reliability": "HIGH"
   },
   "STOCKS": {
-    "title": "[S&P 500] UP: Price Holds Above MA20 as Inflation Eases and Tech Rotation Offers Value Entry",
-    "date": "2026-12-02 22:41",
+    "title": "S&P 500 Framework: Analyzing Liquidity Zones in Consolidation",
+    "date": "2026-12-04 02:56",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
-    "prediction_direction": "UP",
-    "recommended_broker": "Interactive Brokers",
+    "prediction_direction": "FLAT",
+    "recommended_broker": "",
     "tldr_points": [
-      "Inflation retreat supports risk-on bias with 10-year yields easing.",
-      "S&P 500 price above MA20 at 7383.34 confirms short-term bullish structure.",
-      "RSI 45.86 indicates neutral momentum; watch for break of MA20 for trend confirmation."
+      "Interest Correlation (Approx): 0.41 (Positive)",
+      "Technical: Driven by Price 7417.53 vs MA20 7361.41",
+      "Liquidity: Targets based on Upper Band 7701.08 / Lower Band 7021.73 / Recent High 7681.29 / Recent Low 6882.66"
     ],
     "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "S&P 500 at 7404 tests MA20 at 7383; inflation retreat keeps bias, RSI 45.86 neutral as key technical level.",
+    "excerpt": "Today's AI analysis outlines the execution plan for S&P 500 around Price 7417.53, RSI(43.29), and MA20(7361.41).",
     "pair": "S&P 500",
     "status": "NEUTRAL",
-    "comment": "S&P 500 at 7404 tests MA20 at 7383; inflation retreat keeps bias, RSI 45.86 neutral as key technical level.",
+    "comment": "Today's AI analysis outlines the execution plan for S&P 500 around Price 7417.53, RSI(43.29), and MA20(7361.41).",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
   "CRYPTO": {
-    "title": "[BTC/USD] UP: AI Flags Support at 59K as Recovery Faces Hurdles",
-    "date": "2026-12-02 22:47",
+    "title": "[BTC/USD] UP: Deep Oversold RSI and Mean-Reversion Setup Toward MA20",
+    "date": "2026-12-04 02:59",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "UP",
     "recommended_broker": "bybit",
     "tldr_points": [
-      "BTC holds below MA20; RSI near 36",
-      "MA20 at 61615.778125 is key recovery ceiling",
-      "Stablecoin and macro headlines add cautious recovery backdrop"
+      "BTC/USD at 52,766.19 trades 13.2% below MA20 of 60,794.87 with RSI-14 at deeply oversold 22.97",
+      "Industry pushback on post-quantum fears suggests panic selling may be exhausted",
+      "Tactical long targeting MA20 mean reversion with stop below 51,200; execute via bybit"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "BTC/USD holds near 59K as RSI cools; recovery faces macro hurdles.",
+    "excerpt": "BTC/USD trades deep below MA20 with RSI at 22.97; tactical mean-reversion long toward 60,794.87 with strict risk control.",
     "pair": "BTC/USD",
-    "status": "NEUTRAL",
-    "comment": "BTC/USD holds near 59K as RSI cools; recovery faces macro hurdles.",
-    "entry": "---",
-    "tp": "---",
-    "sl": "---",
+    "status": "BUY",
+    "comment": "Deeply oversold RSI and price discount to MA20 favor a mean-reversion bounce.",
+    "entry": "52766.19",
+    "tp": "60794.87",
+    "sl": "51200.00",
     "reliability": "MEDIUM"
   }
 }
