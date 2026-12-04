@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "[USD/JPY] UP: AI Detects Support at MA20 as Fundamentals Turn Bullish",
-    "date": "2026-12-04 02:47",
+    "title": "[USD/JPY] UP: Price Holds Above MA20 as NFP Expectations Support Dollar",
+    "date": "2026-12-04 21:52",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "tldr_points": [
-      "US factory orders and ISM services PMI beat estimates, supporting USD strength",
-      "Price reclaims key swing support above the 20-day moving average",
-      "RSI-14 at 62.7 indicates bullish momentum without overbought extension"
+      "USD/JPY trades at 161.045, above the 20-day moving average of 159.484, with RSI-14 at 65.92 indicating bullish momentum without extreme overextension.",
+      "The widening distribution of US NFP forecasts raises event risk; a stronger-than-expected print would reinforce hawkish Fed pricing and support the dollar.",
+      "Tactical bias favors buying dips toward MA20 support at 159.484, with resistance near 162.50 and invalidation below 158.50."
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "USDJPY rebounds above MA20 on strong US services and factory data; tactical long bias with defined risk parameters.",
+    "excerpt": "USD/JPY above MA20 at 161.045, RSI 65.92; NFP expectations support dollar strength and long bias toward 162.50.",
     "pair": "USD/JPY",
     "status": "BUY",
-    "comment": "Strong US data and technical reclamation of MA20 support a bullish bias for USD/JPY.",
-    "entry": "160.50",
+    "comment": "Price above MA20 with bullish RSI momentum; NFP expectations favor further dollar gains.",
+    "entry": "159.70",
     "tp": "162.50",
-    "sl": "159.30",
+    "sl": "158.50",
     "reliability": "HIGH"
   },
   "STOCKS": {
     "title": "S&P 500 Framework: Analyzing Liquidity Zones in Consolidation",
-    "date": "2026-12-04 02:56",
+    "date": "2026-12-04 22:07",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
     "prediction_direction": "FLAT",
     "recommended_broker": "",
     "tldr_points": [
       "Interest Correlation (Approx): 0.41 (Positive)",
-      "Technical: Driven by Price 7417.53 vs MA20 7361.41",
-      "Liquidity: Targets based on Upper Band 7701.08 / Lower Band 7021.73 / Recent High 7681.29 / Recent Low 6882.66"
+      "Technical: Driven by Price 7405.98 vs MA20 7360.83",
+      "Liquidity: Targets based on Upper Band 7700.14 / Lower Band 7021.52 / Recent High 7681.29 / Recent Low 6882.66"
     ],
     "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "Today's AI analysis outlines the execution plan for S&P 500 around Price 7417.53, RSI(43.29), and MA20(7361.41).",
+    "excerpt": "Today's AI analysis outlines the execution plan for S&P 500 around Price 7405.98, RSI(42.79), and MA20(7360.83).",
     "pair": "S&P 500",
     "status": "NEUTRAL",
-    "comment": "Today's AI analysis outlines the execution plan for S&P 500 around Price 7417.53, RSI(43.29), and MA20(7361.41).",
+    "comment": "Today's AI analysis outlines the execution plan for S&P 500 around Price 7405.98, RSI(42.79), and MA20(7360.83).",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
   "CRYPTO": {
-    "title": "[BTC/USD] UP: Deep Oversold RSI and Mean-Reversion Setup Toward MA20",
-    "date": "2026-12-04 02:59",
+    "title": "[BTC/USD] UP: Oversold RSI and Short Covering Amid ETF Capitulation",
+    "date": "2026-12-04 22:11",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "UP",
     "recommended_broker": "bybit",
     "tldr_points": [
-      "BTC/USD at 52,766.19 trades 13.2% below MA20 of 60,794.87 with RSI-14 at deeply oversold 22.97",
-      "Industry pushback on post-quantum fears suggests panic selling may be exhausted",
-      "Tactical long targeting MA20 mean reversion with stop below 51,200; execute via bybit"
+      "BTC/USD is below MA20 but RSI-14 is oversold, suggesting a tactical reversal toward MA20.",
+      "ETF outflows and capitulation are headline risk, offset by short covering, Ark's ETF purchases, and Musk's AI-risk commentary.",
+      "Execution bias is long with entry near 51851.91, TP at MA20 60180.79, and SL at 50000.00 via [bybit]."
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "BTC/USD trades deep below MA20 with RSI at 22.97; tactical mean-reversion long toward 60,794.87 with strict risk control.",
+    "excerpt": "BTC/USD tactical: oversold RSI, short covering, ETF outflows; bounce toward MA20 with bybit execution.",
     "pair": "BTC/USD",
-    "status": "BUY",
-    "comment": "Deeply oversold RSI and price discount to MA20 favor a mean-reversion bounce.",
-    "entry": "52766.19",
-    "tp": "60794.87",
-    "sl": "51200.00",
+    "status": "NEUTRAL",
+    "comment": "BTC/USD tactical: oversold RSI, short covering, ETF outflows; bounce toward MA20 with bybit execution.",
+    "entry": "---",
+    "tp": "---",
+    "sl": "---",
     "reliability": "MEDIUM"
   }
 }

@@ -1,73 +1,73 @@
 [
   {
     "id": "2026-12-04-crypto-ja",
-    "date": "2026-12-04 02:59",
-    "title": "警戒アラート：BTC/USDの構造的変化と下落リスクの徹底検証",
+    "date": "2026-12-04 22:11",
+    "title": "[BTC/USD] DOWN: MA20離脱とオーバーサルによる下押し",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "DOWN",
     "recommended_broker": "bitflyer",
-    "excerpt": "本日のAI解析では、BTC/USDの現在価格 52766.19、RSI(22.97)、MA20(60794.87)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "excerpt": "BTC/USDは52000ドル割れでMA20を下回り、RSI26.4のオーバーサルが売り圧力を助長。ETF資金流出が下押し要因となる。",
     "result": "PENDING",
     "locale": "ja"
   },
   {
     "id": "2026-12-04-crypto-en",
-    "date": "2026-12-04 02:59",
-    "title": "[BTC/USD] UP: Deep Oversold RSI and Mean-Reversion Setup Toward MA20",
+    "date": "2026-12-04 22:11",
+    "title": "[BTC/USD] UP: Oversold RSI and Short Covering Amid ETF Capitulation",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "UP",
     "recommended_broker": "bybit",
-    "excerpt": "BTC/USD trades deep below MA20 with RSI at 22.97; tactical mean-reversion long toward 60,794.87 with strict risk control.",
+    "excerpt": "BTC/USD tactical: oversold RSI, short covering, ETF outflows; bounce toward MA20 with bybit execution.",
     "result": "PENDING",
     "locale": "en"
   },
   {
     "id": "2026-12-04-stocks-ja",
-    "date": "2026-12-04 02:56",
-    "title": "[S&P 500] UP: MA20上抜けとAI関連ファンダメンタルズの整合性",
+    "date": "2026-12-04 22:07",
+    "title": "[S&P 500] UP: MA20上抜けRSI42で横ばいとAI楽観が支援",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
     "prediction_direction": "UP",
-    "recommended_broker": "",
-    "excerpt": "S&P500はMA20上抜け、RSI43で中立的上昇余地、AI関連銘柄が支援する可能性が示唆される。",
+    "recommended_broker": "XYZ証券",
+    "excerpt": "S&P500はMA20上抜けRSI42で横ばい、7日続落の歴史的反転期待が高まりつつあり、短期的な上げ目配置が示唆される。",
     "result": "PENDING",
     "locale": "ja"
   },
   {
     "id": "2026-12-04-stocks-en",
-    "date": "2026-12-04 02:56",
+    "date": "2026-12-04 22:07",
     "title": "S&P 500 Framework: Analyzing Liquidity Zones in Consolidation",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
     "prediction_direction": "FLAT",
     "recommended_broker": "",
-    "excerpt": "Today's AI analysis outlines the execution plan for S&P 500 around Price 7417.53, RSI(43.29), and MA20(7361.41).",
+    "excerpt": "Today's AI analysis outlines the execution plan for S&P 500 around Price 7405.98, RSI(42.79), and MA20(7360.83).",
     "result": "PENDING",
     "locale": "en"
   },
   {
     "id": "2026-12-04-fx-ja",
-    "date": "2026-12-04 02:47",
+    "date": "2026-12-04 21:52",
     "title": "[USD/JPY] UP: MA20での反発と強気ファンダメンタルズの整合性を確認",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "dmm-fx",
-    "excerpt": "USD/JPYは現在価格160.77099609375がMA20（159.31664962768554）を上回る反発と、米国の10月受注増や11月サービスPMI上振れを背景に、上振れ圧力と下落リスクが拧れた短期バイナリを示す。",
+    "excerpt": "USD/JPYは現在価格161.04、MA20 159.48を上回り、RSI(14) 65.92で上昇モーメンタルを示す。直近ニュースはリスク資産回帰と安全資産ニーズが交錯し、テクニカル反発を軸とした運用戦略が中心となる。",
     "result": "PENDING",
     "locale": "ja"
   },
   {
     "id": "2026-12-04-fx-en",
-    "date": "2026-12-04 02:47",
-    "title": "[USD/JPY] UP: AI Detects Support at MA20 as Fundamentals Turn Bullish",
+    "date": "2026-12-04 21:52",
+    "title": "[USD/JPY] UP: Price Holds Above MA20 as NFP Expectations Support Dollar",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
-    "excerpt": "USDJPY rebounds above MA20 on strong US services and factory data; tactical long bias with defined risk parameters.",
+    "excerpt": "USD/JPY above MA20 at 161.045, RSI 65.92; NFP expectations support dollar strength and long bias toward 162.50.",
     "result": "PENDING",
     "locale": "en"
   },
@@ -104,7 +104,7 @@
     "prediction_direction": "UP",
     "recommended_broker": "主要ブローカー",
     "excerpt": "S&P500はMA20を上抜けし短期上昇トレンド入り、RSI中立圏で買い増し余地が残る。",
-    "result": "PENDING",
+    "result": "HIT",
     "locale": "ja"
   },
   {
@@ -116,7 +116,7 @@
     "prediction_direction": "UP",
     "recommended_broker": "Interactive Brokers",
     "excerpt": "S&P 500 at 7404 tests MA20 at 7383; inflation retreat keeps bias, RSI 45.86 neutral as key technical level.",
-    "result": "PENDING",
+    "result": "HIT",
     "locale": "en"
   },
   {
@@ -128,7 +128,7 @@
     "prediction_direction": "UP",
     "recommended_broker": "dmm-fx",
     "excerpt": "米雇用統計控えドル買い優勢、161.17でMA20乖離拡大。RSI 67.6は過熱感薄く上値追い継続を示唆。162.00目標に押し目買い戦略有効。",
-    "result": "PENDING",
+    "result": "HIT",
     "locale": "ja"
   },
   {
@@ -140,7 +140,7 @@
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "excerpt": "USD/JPY holds above MA20 as firm USD and Fed hike risk favor upside; tactical dip buy watch.",
-    "result": "PENDING",
+    "result": "HIT",
     "locale": "en"
   },
   {
