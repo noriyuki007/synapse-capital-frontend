@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "[USD/JPY] UP: 本日のAI解析 Detects MA20 Support as Fundamentals Turn Bullish",
-    "date": "2026-12-05 14:55",
+    "title": "USD/JPY: AI Analysis Identifies High-Probability Bullish Scenario",
+    "date": "2026-12-06 01:48",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "tldr_points": [
-      "USD/JPY trades above MA20 with RSI-14 at 64.95",
-      "Nonfarm payrolls miss and China hack add mixed fundamental pressure",
-      "Tactical long bias toward MA20 with resistance near 161.50"
+      "Interest Correlation (Approx): -0.00 (Negative)",
+      "Technical: Driven by Price 160.93 vs MA20 159.48",
+      "Liquidity: Targets based on Upper Band 160.94 / Lower Band 158.02 / Recent High 161.46 / Recent Low 157.85"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "USD/JPY holds above MA20 with RSI 64.95; nonfarm miss and China hack set up tactical long toward 161.50.",
+    "excerpt": "Today's AI analysis outlines the execution plan for USD/JPY around Price 160.93, RSI(64.95), and MA20(159.48).",
     "pair": "USD/JPY",
-    "status": "BUY",
-    "comment": "Short-term bullish structure above MA20 supports a tactical long toward 161.50.",
-    "entry": "159.47884979248047",
-    "tp": "161.50",
-    "sl": "158.80",
+    "status": "NEUTRAL",
+    "comment": "Today's AI analysis outlines the execution plan for USD/JPY around Price 160.93, RSI(64.95), and MA20(159.48).",
+    "entry": "---",
+    "tp": "---",
+    "sl": "---",
     "reliability": "MEDIUM"
   },
   "STOCKS": {
-    "title": "[S&P 500] DOWN: MA20 resistance aligns with index rollover amid sector rotation",
-    "date": "2026-12-05 15:02",
+    "title": "S&P 500: AI Analytics Detects Bearish Structural Shift",
+    "date": "2026-12-06 01:50",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
     "prediction_direction": "DOWN",
-    "recommended_broker": "Interactive Brokers",
+    "recommended_broker": "",
     "tldr_points": [
-      "MA20 resistance at 7358 caps near-term upside amid S&P 500 rebalancing.",
-      "Cheniere Energy inclusion drives energy sector flows with neutral macro impact.",
-      "Nvidia weakness and IBM Buffett divestment underscore tech valuation reassessment."
+      "Interest Correlation (Approx): 0.42 (Positive)",
+      "Technical: Driven by Price 7297.07 vs MA20 7358.00",
+      "Liquidity: Targets based on Upper Band 7698.50 / Lower Band 7017.49 / Recent High 7652.76 / Recent Low 6882.66"
     ],
     "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "S&P 500 tests MA20 resistance at 7358; technicals tilt downside amid mixed fundamentals.",
+    "excerpt": "Today's AI analysis outlines the execution plan for S&P 500 around Price 7297.07, RSI(40.35), and MA20(7358.00).",
     "pair": "S&P 500",
-    "status": "SELL",
-    "comment": "Sub-MA20 with RSI 40.3 favors near-term downside; key resistance at 7358.",
-    "entry": "7297.07",
-    "tp": "7358.00",
-    "sl": "7245.00",
+    "status": "NEUTRAL",
+    "comment": "Today's AI analysis outlines the execution plan for S&P 500 around Price 7297.07, RSI(40.35), and MA20(7358.00).",
+    "entry": "---",
+    "tp": "---",
+    "sl": "---",
     "reliability": "MEDIUM"
   },
   "CRYPTO": {
-    "title": "[BTC/USD] DOWN: Price Below MA20 As Sell-Off Deepens",
-    "date": "2026-12-05 15:14",
+    "title": "[BTC/USD] DOWN: RSI 11.58 and MA20 confluence signal deep correction ahead",
+    "date": "2026-12-06 01:52",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "DOWN",
     "recommended_broker": "bybit",
     "tldr_points": [
-      "BTC/USD is below MA20 and RSI-14 is oversold.",
-      "Price is 15171.76 below MA20; MA20 at 59820.64 caps rallies.",
-      "Use [bybit] for execution; short bias with tight risk."
+      "Price below MA20 with RSI 11.58 indicates extreme oversold conditions",
+      "Regulatory developments provide long-term institutional support amid short-term selling",
+      "Margin call cascades and leverage unwinding drive near-term downside pressure"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "BTC/USD bearish: price below MA20, RSI oversold, and negative headlines keep targets cut.",
+    "excerpt": "BTC/USD at 42924.27 breaches below MA20 58737 RSI 11.58 extreme oversold margin calls force leverage unwinding globally now.",
     "pair": "BTC/USD",
-    "status": "NEUTRAL",
-    "comment": "BTC/USD bearish: price below MA20, RSI oversold, and negative headlines keep targets cut.",
-    "entry": "---",
-    "tp": "---",
-    "sl": "---",
-    "reliability": "MEDIUM"
+    "status": "SELL",
+    "comment": "Price below MA20 and RSI 11.58 extreme oversold triggers short bias",
+    "entry": "42924.27",
+    "tp": "40000.00",
+    "sl": "59000.00",
+    "reliability": "HIGH"
   }
 }

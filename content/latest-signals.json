@@ -1,7 +1,7 @@
 {
   "FX": {
-    "title": "インテリジェンス：USD/JPYの強気相場における利益確定ポイント",
-    "date": "2026-12-05 14:55",
+    "title": "USD/JPY：AI解析が示す上昇シナリオと戦略的リスク管理",
+    "date": "2026-12-06 01:48",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
@@ -22,47 +22,47 @@
     "reliability": "MEDIUM"
   },
   "STOCKS": {
-    "title": "[S&P 500] DOWN: MA20未回復と弱マクロリスク",
-    "date": "2026-12-05 15:02",
+    "title": "[S&P 500] DOWN: MA20（7358）下方での推移とRSI40のモメンタム減速を確認",
+    "date": "2026-12-06 01:50",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
     "prediction_direction": "DOWN",
-    "recommended_broker": "[]",
+    "recommended_broker": "",
     "tldr_points": [
-      "S&P 500はMA20未回復、RSI(14)は40.3で下げ優位",
-      "Cheniere Energy/ロイバント採用、NVIDIA弱さと量子リスクがマクロを低迷",
-      "株価はMA20未回復、短線下落バイナリクスでリスク管理を徹底"
+      "現在値7297はMA20（7358）を約0.8%下回り、短期トレンド構造は弱含み",
+      "RSI(14)40.35は中立下位で、オーバーセールド（30）までの下落余地を残す",
+      "MA20反落を狙う戦術的ショート、TP7130／SL7385（MA20上方）でR:R約1.9"
     ],
     "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "S&P 500は現在値7297.07に対しMA20 7357.9959を下回り、RSI(14) 40.35で下げ優位。Cheniere Energy/ロイバント採用、NVIDIA弱さと量子リスクを背景に、マクロリスクが高まる中で方向は下へ偏る。",
+    "excerpt": "S&P 500は7297でMA20（7358）を下回り、RSI40とモメンタム減速を示す。年末のセクターローテーション観測を背景に、MA20反落を狙う戦術的ショートと具体値（TP7130／SL7385）を提示する。",
     "pair": "S&P 500",
     "status": "SELL",
-    "comment": "価格がMA20未回復、RSI(14) 40.3で下げ優位",
-    "entry": "7297.06982421875",
-    "tp": "7200.00",
-    "sl": "7360.00",
+    "comment": "価格はMA20（7358）を下回りRSI40でモメンタム減速、下方継続の優位性を確認",
+    "entry": "7297.00",
+    "tp": "7130.00",
+    "sl": "7385.00",
     "reliability": "MEDIUM"
   },
   "CRYPTO": {
-    "title": "BTC/USD戦略：ベア相場におけるドローダウン極小化プロトコル",
-    "date": "2026-12-05 15:14",
+    "title": "[BTC/USD] DOWN: MA20超えの戻り売りが基本、超売でも下記事象継続",
+    "date": "2026-12-06 01:52",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "DOWN",
     "recommended_broker": "bitflyer",
     "tldr_points": [
-      "金利相関（近似）: 0.17で正相関傾向",
-      "テクニカル: 現在価格 44648.88 と MA20 59820.64 の位置関係が主導",
-      "需給: 上限帯 68793.96 / 下限帯 50847.33 / 直近高値 66055.10 / 直近安値 43277.99 によるターゲット設計"
+      "BTCは42,924ドルまで下落し、MA20の58,737ドルから約27.3%の下方乖離",
+      "RSI14は11.58と極端な超売だが、トレンドは弱気でリバウンドは戻り売りの好機",
+      "財庫会社・証拠金対応の売り圧力が残る一方、KrakenのOCC条件付き承認は中長期の構造的改善材料"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "本日のAI解析では、BTC/USDの現在価格 44648.88、RSI(17.72)、MA20(59820.64)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "excerpt": "BTC/USDは42,924ドルとMA20を大幅下回り、RSI14は11.58の極端な超売。本日のAI解析では反発可能性を認めつつ、機関投資家は戻り売り主体で対応すべきと判断。",
     "pair": "BTC/USD",
-    "status": "NEUTRAL",
-    "comment": "本日のAI解析では、BTC/USDの現在価格 44648.88、RSI(17.72)、MA20(59820.64)を軸に、金利相関と需給帯から実行プランを整理する。",
-    "entry": "---",
-    "tp": "---",
-    "sl": "---",
+    "status": "SELL",
+    "comment": "MA20乖離と財庫会社の売却圧力が継続し、超売反発は戻り売り候補。反発待ちで戦術的ショート。",
+    "entry": "45500.00",
+    "tp": "41500.00",
+    "sl": "48500.00",
     "reliability": "MEDIUM"
   }
 }
