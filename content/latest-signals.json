@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "[USD/JPY] DOWN: NFP下振れとリスクオフがMA20回帰の調整圧力を強化",
-    "date": "2026-12-05 07:59",
+    "title": "インテリジェンス：USD/JPYの強気相場における利益確定ポイント",
+    "date": "2026-12-05 14:55",
     "genre": "FX",
     "target_pair": "USD/JPY",
-    "prediction_direction": "DOWN",
+    "prediction_direction": "UP",
     "recommended_broker": "dmm-fx",
     "tldr_points": [
-      "NFP下振れによる米金利低下がUSD/JPYの上値を抑制",
-      "中国関連の地政学リスクと暗号資産安がリスク選好を下押し",
-      "160.70台は上値余地が限られ、MA20近辺への調整を想定"
+      "金利相関（近似）: -0.00で負相関傾向",
+      "テクニカル: 現在価格 160.93 と MA20 159.48 の位置関係が主導",
+      "需給: 上限帯 160.94 / 下限帯 158.02 / 直近高値 161.46 / 直近安値 157.85 によるターゲット設計"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "NFP下振れと中国関連の地政学リスクが米金利とリスク選好を下押し。USD/JPYは160.70台の上値余地が限られ、MA20近辺への調整を想定した戦術的売りを優先する。",
+    "excerpt": "本日のAI解析では、USD/JPYの現在価格 160.93、RSI(64.95)、MA20(159.48)を軸に、金利相関と需給帯から実行プランを整理する。",
     "pair": "USD/JPY",
-    "status": "SELL",
-    "comment": "NFP下振れによる米金利低下とリスクオフが上値を抑え、MA20への調整圧力が優勢。",
-    "entry": "160.70",
-    "tp": "159.50",
-    "sl": "161.35",
-    "reliability": "MEDIUM"
-  },
-  "STOCKS": {
-    "title": "S&P 500戦略：ベア相場におけるドローダウン極小化プロトコル",
-    "date": "2026-12-05 08:02",
-    "genre": "STOCKS",
-    "target_pair": "S&P 500",
-    "prediction_direction": "DOWN",
-    "recommended_broker": "",
-    "tldr_points": [
-      "金利相関（近似）: 0.42で正相関傾向",
-      "テクニカル: 現在価格 7297.07 と MA20 7358.00 の位置関係が主導",
-      "需給: 上限帯 7698.50 / 下限帯 7017.49 / 直近高値 7652.76 / 直近安値 6882.66 によるターゲット設計"
-    ],
-    "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "本日のAI解析では、S&P 500の現在価格 7297.07、RSI(40.35)、MA20(7358.00)を軸に、金利相関と需給帯から実行プランを整理する。",
-    "pair": "S&P 500",
     "status": "NEUTRAL",
-    "comment": "本日のAI解析では、S&P 500の現在価格 7297.07、RSI(40.35)、MA20(7358.00)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "comment": "本日のAI解析では、USD/JPYの現在価格 160.93、RSI(64.95)、MA20(159.48)を軸に、金利相関と需給帯から実行プランを整理する。",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
+  "STOCKS": {
+    "title": "[S&P 500] DOWN: MA20未回復と弱マクロリスク",
+    "date": "2026-12-05 15:02",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "DOWN",
+    "recommended_broker": "[]",
+    "tldr_points": [
+      "S&P 500はMA20未回復、RSI(14)は40.3で下げ優位",
+      "Cheniere Energy/ロイバント採用、NVIDIA弱さと量子リスクがマクロを低迷",
+      "株価はMA20未回復、短線下落バイナリクスでリスク管理を徹底"
+    ],
+    "chart_image": "/images/market-analysis-stocks.png",
+    "excerpt": "S&P 500は現在値7297.07に対しMA20 7357.9959を下回り、RSI(14) 40.35で下げ優位。Cheniere Energy/ロイバント採用、NVIDIA弱さと量子リスクを背景に、マクロリスクが高まる中で方向は下へ偏る。",
+    "pair": "S&P 500",
+    "status": "SELL",
+    "comment": "価格がMA20未回復、RSI(14) 40.3で下げ優位",
+    "entry": "7297.06982421875",
+    "tp": "7200.00",
+    "sl": "7360.00",
+    "reliability": "MEDIUM"
+  },
   "CRYPTO": {
-    "title": "[BTC/USD] DOWN: MA20未達と暗号資産混乱の逆風を確認",
-    "date": "2026-12-05 08:10",
+    "title": "BTC/USD戦略：ベア相場におけるドローダウン極小化プロトコル",
+    "date": "2026-12-05 15:14",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "DOWN",
     "recommended_broker": "bitflyer",
     "tldr_points": [
-      "価格がMA20未達で逆風リスクが優勢",
-      "RSI(14)が15.93と超売水準を示唆",
-      "ショート方向を基本としリスク管理を厳守"
+      "金利相関（近似）: 0.17で正相関傾向",
+      "テクニカル: 現在価格 44648.88 と MA20 59820.64 の位置関係が主導",
+      "需給: 上限帯 68793.96 / 下限帯 50847.33 / 直近高値 66055.10 / 直近安値 43277.99 によるターゲット設計"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "BTC/USDは42190.48でMA20未達。金利リスク回避と暗号資産混乱が共振。Twenty One Capital第2位、MSTR約23億ドル損失、Fidelity ETF申請、World Liberty銀行頭字阻止、AI脅威増大リスクを総合判断。",
+    "excerpt": "本日のAI解析では、BTC/USDの現在価格 44648.88、RSI(17.72)、MA20(59820.64)を軸に、金利相関と需給帯から実行プランを整理する。",
     "pair": "BTC/USD",
-    "status": "SELL",
-    "comment": "価格がMA20未達で逆風リスクが優勢、RSI超売も下支えせずショートを基本",
-    "entry": "42190.48046875",
-    "tp": "39000.00000000",
-    "sl": "45000.00000000",
+    "status": "NEUTRAL",
+    "comment": "本日のAI解析では、BTC/USDの現在価格 44648.88、RSI(17.72)、MA20(59820.64)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "entry": "---",
+    "tp": "---",
+    "sl": "---",
     "reliability": "MEDIUM"
   }
 }
