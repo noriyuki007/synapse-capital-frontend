@@ -1,5 +1,77 @@
 [
   {
+    "id": "2026-12-07-crypto-ja",
+    "date": "2026-12-07 01:51",
+    "title": "[BTC/USD] DOWN: MA20割れと売り圧力が優勢",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "DOWN",
+    "recommended_broker": "bitflyer",
+    "excerpt": "BTC/USDはMA20割れと売り圧力で下押しを想定。RSI(14)は20.78と超売水準を示すが、StanChartの目標引き下げやMetaplanet BTC売却、Trump Media margin call関連が反発を阻害。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-07-crypto-en",
+    "date": "2026-12-07 01:51",
+    "title": "[BTC/USD] UP: RSI(14) Oversold, MA20 Resistance Acts as Supply Zone as Macro Risks Mixed",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "UP",
+    "recommended_broker": "bybit",
+    "excerpt": "BTC/USD trades near multi-week lows with oversold RSI; mixed headlines cap upside before MA20 reclaim.",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
+    "id": "2026-12-07-stocks-ja",
+    "date": "2026-12-07 01:50",
+    "title": "[S&P 500] DOWN: MA20下での momentum 劣化とFOMC前イベントリスクの重複を確認",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "DOWN",
+    "recommended_broker": "",
+    "excerpt": "11月の大幅下落後、指数はMA20を0.8%下回りRSIは40.3。FOMCと半導体決算が重なる週は、7358回復まで戻り売り優位の戦術を推奨する。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-07-stocks-en",
+    "date": "2026-12-07 01:50",
+    "title": "[S&P 500] UP: Mean Reversion Toward MA20 Ahead of Fed and Chip Earnings",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "UP",
+    "recommended_broker": "Interactive Brokers",
+    "excerpt": "S&P 500 tests MA20 support at 7358 as RSI approaches oversold; December seasonality favors mean reversion.",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
+    "id": "2026-12-07-fx-ja",
+    "date": "2026-12-07 01:48",
+    "title": "[USD/JPY] DOWN: 弱い雇用統計と地政学リスクによるJPY優位、161円台の戻り売り",
+    "genre": "FX",
+    "target_pair": "USD/JPY",
+    "prediction_direction": "DOWN",
+    "recommended_broker": "dmm-fx",
+    "excerpt": "米雇用統計の弱さ、中国関連サイバー事件、暗号資産急落がリスク回避を促し、JPYが相対的に優位。テクニカルはMA20上だが161円台で失速すれば上値は限定的で、戻り売りから159円方向を狙う。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-07-fx-en",
+    "date": "2026-12-07 01:48",
+    "title": "[USD/JPY] UP: AI Detects Support at MA20 as Fundamentals Turn Bullish",
+    "genre": "FX",
+    "target_pair": "USD/JPY",
+    "prediction_direction": "UP",
+    "recommended_broker": "xm-trading",
+    "excerpt": "USD/JPY rises above MA20 with bullish RSI; MA20 support and carry trade drive upside despite risk‑off headlines.",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
     "id": "2026-12-06-crypto-ja",
     "date": "2026-12-06 14:52",
     "title": "[BTC/USD] DOWN: MA20離脱とRSI12.1が示す下方リスク",
@@ -104,7 +176,7 @@
     "prediction_direction": "DOWN",
     "recommended_broker": "[]",
     "excerpt": "S&P 500は現在値7297.07に対しMA20 7357.9959を下回り、RSI(14) 40.35で下げ優位。Cheniere Energy/ロイバント採用、NVIDIA弱さと量子リスクを背景に、マクロリスクが高まる中で方向は下へ偏る。",
-    "result": "PENDING",
+    "result": "MISS",
     "locale": "ja"
   },
   {
@@ -116,7 +188,7 @@
     "prediction_direction": "DOWN",
     "recommended_broker": "Interactive Brokers",
     "excerpt": "S&P 500 tests MA20 resistance at 7358; technicals tilt downside amid mixed fundamentals.",
-    "result": "PENDING",
+    "result": "MISS",
     "locale": "en"
   },
   {
@@ -140,7 +212,7 @@
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "excerpt": "USD/JPY holds above MA20 with RSI 64.95; nonfarm miss and China hack set up tactical long toward 161.50.",
-    "result": "PENDING",
+    "result": "HIT",
     "locale": "en"
   },
   {
