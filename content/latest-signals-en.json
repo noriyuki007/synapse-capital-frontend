@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "[USD/JPY] UP: AI Detects Support at MA20 as Fundamentals Turn Bullish",
-    "date": "2026-12-07 15:02",
+    "title": "Tactical Intelligence: USD/JPY Positioning for Growth Phase",
+    "date": "2026-12-08 06:22",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "tldr_points": [
-      "Price holds above MA20 with bullish order flow",
-      "BoE hike expectations lift USD despite BOJ tightening concerns",
-      "RSI at 67 indicates moderate momentum, not yet overbought"
+      "Interest Correlation (Approx): 0.08 (Positive)",
+      "Technical: Driven by Price 160.38 vs MA20 159.58",
+      "Liquidity: Targets based on Upper Band 160.99 / Lower Band 158.18 / Recent High 161.46 / Recent Low 157.87"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "USD/JPY eyes upside toward 162 as BoE hike expectations lift USD while BOJ tightening remains pending.",
+    "excerpt": "Today's AI analysis outlines the execution plan for USD/JPY around Price 160.38, RSI(60.31), and MA20(159.58).",
     "pair": "USD/JPY",
     "status": "NEUTRAL",
-    "comment": "USD/JPY eyes upside toward 162 as BoE hike expectations lift USD while BOJ tightening remains pending.",
+    "comment": "Today's AI analysis outlines the execution plan for USD/JPY around Price 160.38, RSI(60.31), and MA20(159.58).",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
   "STOCKS": {
-    "title": "[S&P 500] DOWN: Price Below MA20 Amid Rate Hike Risks and Nvidia-Centric Pressure",
-    "date": "2026-12-07 15:06",
+    "title": "[S&P 500] DOWN: Nvidia-Led De-risking Pressures Index Below MA20 as RSI Signals Fading Momentum",
+    "date": "2026-12-08 06:24",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
     "prediction_direction": "DOWN",
-    "recommended_broker": "",
+    "recommended_broker": "Interactive Brokers",
     "tldr_points": [
-      "Price at 7297.07 trades below MA20 at 7357.99 with RSI-14 at 40.35, indicating near-term bearish bias.",
-      "Rate hike risks and Nvidia-focused futures flow are driving intraday selling pressure.",
-      "Tactical sell setup targets 7200.00 with stop above 7365.00."
+      "SPX breaks MA20 (7350.28) as Nvidia selloff triggers broad de-risking",
+      "RSI-14 at 42.54 reflects waning upside momentum without oversold relief",
+      "Key support at 7150–7180 zone; failure opens path to 7000 psychological handle"
     ],
     "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "S&P 500 below MA20 with RSI at 40.35; rate hike risks and Nvidia pressure favor downside toward 7200 support.",
+    "excerpt": "SPX slips below MA20 amid Nvidia-driven tech liquidation; RSI 42.5 signals further downside risk toward 7150 support.",
     "pair": "S&P 500",
     "status": "SELL",
-    "comment": "Price below MA20 with RSI at 40.35 and rate hike risks favor near-term downside.",
-    "entry": "7297.07",
-    "tp": "7200.00",
-    "sl": "7365.00",
-    "reliability": "MEDIUM"
+    "comment": "Break below MA20 with negative gamma and fading momentum signals continuation to 7150 support zone.",
+    "entry": "7340.00",
+    "tp": "7160.00",
+    "sl": "7375.00",
+    "reliability": "HIGH"
   },
   "CRYPTO": {
-    "title": "BTC/USD Strategy: Defense and Risk Mitigation in Downtrend",
-    "date": "2026-12-07 15:08",
+    "title": "[BTC/USD] UP: Oversold BTC near MA20 support, fundamentals turning bullish",
+    "date": "2026-12-08 06:26",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
-    "prediction_direction": "DOWN",
+    "prediction_direction": "UP",
     "recommended_broker": "bybit",
     "tldr_points": [
-      "Interest Correlation (Approx): 0.21 (Positive)",
-      "Technical: Driven by Price 47926.71 vs MA20 57895.32",
-      "Liquidity: Targets based on Upper Band 69644.12 / Lower Band 46146.52 / Recent High 65365.13 / Recent Low 40863.93"
+      "Oversold BTC near MA20 support",
+      "RSI 23 indicates extreme oversold conditions",
+      "Fundamentals turning bullish with DeFi buying and infrastructure developments"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "Today's AI analysis outlines the execution plan for BTC/USD around Price 47926.71, RSI(24.64), and MA20(57895.32).",
+    "excerpt": "Oversold BTC near MA20 support, RSI 23, fundamentals turning bullish; target MA20 break for upside.",
     "pair": "BTC/USD",
-    "status": "NEUTRAL",
-    "comment": "Today's AI analysis outlines the execution plan for BTC/USD around Price 47926.71, RSI(24.64), and MA20(57895.32).",
-    "entry": "---",
-    "tp": "---",
-    "sl": "---",
-    "reliability": "MEDIUM"
+    "status": "BUY",
+    "comment": "BTC is oversold with price near MA20 support and fundamentals turning bullish, offering a high‑probability upside bounce.",
+    "entry": "47583",
+    "tp": "56953",
+    "sl": "46000",
+    "reliability": "HIGH"
   }
 }
