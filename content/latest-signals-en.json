@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "Tactical Intelligence: USD/JPY Positioning for Growth Phase",
-    "date": "2026-12-08 06:22",
+    "title": "[USD/JPY] UP: MA20 Support Holds as FOMC Risk Advances",
+    "date": "2026-12-08 18:43",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "tldr_points": [
-      "Interest Correlation (Approx): 0.08 (Positive)",
-      "Technical: Driven by Price 160.38 vs MA20 159.58",
-      "Liquidity: Targets based on Upper Band 160.99 / Lower Band 158.18 / Recent High 161.46 / Recent Low 157.87"
+      "MA20 at 159.7316993713379 is immediate support",
+      "RSI-14 at 63.842178624537475 is bullish but not overbought",
+      "FOMC and EU-China trade are key volatility catalysts"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "Today's AI analysis outlines the execution plan for USD/JPY around Price 160.38, RSI(60.31), and MA20(159.58).",
+    "excerpt": "USD/JPY holds above MA20 with RSI bullish; FOMC and rate outlook set tactical upside bias.",
     "pair": "USD/JPY",
+    "status": "BUY",
+    "comment": "Short-term bias is UP as price trades above MA20 and RSI-14 is not overbought.",
+    "entry": "159.7316993713379",
+    "tp": "161.0000",
+    "sl": "159.4000",
+    "reliability": "MEDIUM"
+  },
+  "STOCKS": {
+    "title": "[S&P 500] UP: Chip Recovery and Fed Expectations Support Retest of MA20 Resistance",
+    "date": "2026-12-08 18:50",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "UP",
+    "recommended_broker": "",
+    "tldr_points": [
+      "S&P 500 trades below MA20 at 7222.54 with RSI-14 at 42.54, indicating near-term downside exhaustion.",
+      "Chip-sector recovery and higher equity futures suggest upward pressure ahead of the FOMC meeting.",
+      "Tactical long bias toward MA20 at 7350.28 with defined risk below recent swing lows."
+    ],
+    "chart_image": "/images/market-analysis-stocks.png",
+    "excerpt": "S&P 500 eyes MA20 retest as chip recovery and Fed focus shape near-term price action.",
+    "pair": "S&P 500",
     "status": "NEUTRAL",
-    "comment": "Today's AI analysis outlines the execution plan for USD/JPY around Price 160.38, RSI(60.31), and MA20(159.58).",
+    "comment": "S&P 500 eyes MA20 retest as chip recovery and Fed focus shape near-term price action.",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
-  "STOCKS": {
-    "title": "[S&P 500] DOWN: Nvidia-Led De-risking Pressures Index Below MA20 as RSI Signals Fading Momentum",
-    "date": "2026-12-08 06:24",
-    "genre": "STOCKS",
-    "target_pair": "S&P 500",
-    "prediction_direction": "DOWN",
-    "recommended_broker": "Interactive Brokers",
-    "tldr_points": [
-      "SPX breaks MA20 (7350.28) as Nvidia selloff triggers broad de-risking",
-      "RSI-14 at 42.54 reflects waning upside momentum without oversold relief",
-      "Key support at 7150–7180 zone; failure opens path to 7000 psychological handle"
-    ],
-    "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "SPX slips below MA20 amid Nvidia-driven tech liquidation; RSI 42.5 signals further downside risk toward 7150 support.",
-    "pair": "S&P 500",
-    "status": "SELL",
-    "comment": "Break below MA20 with negative gamma and fading momentum signals continuation to 7150 support zone.",
-    "entry": "7340.00",
-    "tp": "7160.00",
-    "sl": "7375.00",
-    "reliability": "HIGH"
-  },
   "CRYPTO": {
-    "title": "[BTC/USD] UP: Oversold BTC near MA20 support, fundamentals turning bullish",
-    "date": "2026-12-08 06:26",
+    "title": "[BTC/USD] UP: Post-Quantum Security Catalysts Align with Oversold RSI to Signal Rebound",
+    "date": "2026-12-08 18:52",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "UP",
     "recommended_broker": "bybit",
     "tldr_points": [
-      "Oversold BTC near MA20 support",
-      "RSI 23 indicates extreme oversold conditions",
-      "Fundamentals turning bullish with DeFi buying and infrastructure developments"
+      "Price is oversold with RSI near 25, indicating a potential bounce.",
+      "MA20 at 56k acts as immediate resistance; a break above could trigger rally.",
+      "Post-quantum security developments and institutional backing provide fundamental upside."
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "Oversold BTC near MA20 support, RSI 23, fundamentals turning bullish; target MA20 break for upside.",
+    "excerpt": "Oversold RSI and post-quantum security catalysts set the stage for a BTC rebound toward MA20, near 45k, resistance at 56k.",
     "pair": "BTC/USD",
-    "status": "BUY",
-    "comment": "BTC is oversold with price near MA20 support and fundamentals turning bullish, offering a high‑probability upside bounce.",
-    "entry": "47583",
-    "tp": "56953",
-    "sl": "46000",
-    "reliability": "HIGH"
+    "status": "NEUTRAL",
+    "comment": "Oversold RSI and post-quantum security catalysts set the stage for a BTC rebound toward MA20, near 45k, resistance at 56k.",
+    "entry": "---",
+    "tp": "---",
+    "sl": "---",
+    "reliability": "MEDIUM"
   }
 }
