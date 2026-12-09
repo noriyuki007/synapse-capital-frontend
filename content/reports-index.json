@@ -1,5 +1,77 @@
 [
   {
+    "id": "2026-12-09-crypto-ja",
+    "date": "2026-12-09 10:42",
+    "title": "[BTC/USD] UP: RSI24.5の売られすぎとMA20回帰を視野に入れた短期反発シナリオ",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "UP",
+    "recommended_broker": "bitflyer",
+    "excerpt": "BTC/USDはMA20（56,168ドル）を大幅に下回る47,453ドルで推移し、RSI(14)は24.5と深刻な売られすぎ圏域にある。401(k)への暗号資産組み入れ規制クリアなど機関資金流入を後押しする材料を背景に、MA20回帰を視野に入れた短期反発シナリオを提示する。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-09-crypto-en",
+    "date": "2026-12-09 10:42",
+    "title": "[BTC/USD] UP: Oversold RSI and DOL 401(k) Catalyst Favor Mean Reversion Toward MA20",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "UP",
+    "recommended_broker": "bybit",
+    "excerpt": "BTC/USD at 47,453; RSI-14 24.5 oversold, price 15.5% below MA20 at 56,168; regulatory tailwinds support tactical long.",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
+    "id": "2026-12-09-stocks-ja",
+    "date": "2026-12-09 10:40",
+    "title": "S&P 500：レンジ圏内での警戒感とプロフェッショナル実行戦略",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "FLAT",
+    "recommended_broker": "",
+    "excerpt": "本日のAI解析では、S&P 500の現在価格 7257.08、RSI(46.68)、MA20(7335.64)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-09-stocks-en",
+    "date": "2026-12-09 10:40",
+    "title": "[S&P 500] DOWN: Price Below MA20 as RSI Signals Bearish Momentum",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "DOWN",
+    "recommended_broker": "",
+    "excerpt": "S&P 500 at 7,257 below MA20 7,336 with RSI 46.7 faces tactical downside toward 7,150 as momentum and breadth deteriorate.",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
+    "id": "2026-12-09-fx-ja",
+    "date": "2026-12-09 10:38",
+    "title": "[USD/JPY] UP: MA20を上回る価格と日米金利差拡大が上値を支援",
+    "genre": "FX",
+    "target_pair": "USD/JPY",
+    "prediction_direction": "UP",
+    "recommended_broker": "dmm-fx",
+    "excerpt": "USD/JPYはMA20を上回る堅調な推移を維持。米国長期金利の上昇と中国人民銀行の安定的な中間価格設定が円売りを下支えし、160.89から上値を試す展開が想定される。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-09-fx-en",
+    "date": "2026-12-09 10:38",
+    "title": "[USD/JPY] UP: AI Detects Support at MA20 as Fundamentals Turn Bullish",
+    "genre": "FX",
+    "target_pair": "USD/JPY",
+    "prediction_direction": "UP",
+    "recommended_broker": "xm-trading",
+    "excerpt": "USD/JPY rises as price holds above MA20, RSI supports upside, and fundamentals tilt toward USD strength.",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
     "id": "2026-12-08-crypto-ja",
     "date": "2026-12-08 18:52",
     "title": "[BTC/USD] DOWN: Price far below MA20 with oversold RSI but macro headwinds persist",
@@ -80,7 +152,7 @@
     "prediction_direction": "UP",
     "recommended_broker": "bitflyer",
     "excerpt": "BTC/USDは現値47926.7109375でMA20 57895.3205078125を下回り、RSI(14)24.63739649176493で超売圏。Saylorの強気シグナルとEthereum Foundationの警告が対立し、MA20反発を軸に限定的なBUY戦略を検討する。",
-    "result": "PENDING",
+    "result": "MISS",
     "locale": "ja"
   },
   {
@@ -92,7 +164,7 @@
     "prediction_direction": "DOWN",
     "recommended_broker": "bybit",
     "excerpt": "Today's AI analysis outlines the execution plan for BTC/USD around Price 47926.71, RSI(24.64), and MA20(57895.32).",
-    "result": "PENDING",
+    "result": "MISS",
     "locale": "en"
   },
   {
@@ -116,7 +188,7 @@
     "prediction_direction": "DOWN",
     "recommended_broker": "",
     "excerpt": "S&P 500 below MA20 with RSI at 40.35; rate hike risks and Nvidia pressure favor downside toward 7200 support.",
-    "result": "PENDING",
+    "result": "HIT",
     "locale": "en"
   },
   {
