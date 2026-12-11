@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "[USD/JPY] UP: Price Holds Above MA20 as Yield Differential Widens Ahead of CPI",
-    "date": "2026-12-10 21:51",
+    "title": "[USD/JPY] UP: Risk Aversion Supports Dollar Despite Overextended RSI",
+    "date": "2026-12-11 16:55",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "tldr_points": [
-      "USD/JPY trades 0.8% above MA20 at 161.18 with RSI at 66, signaling sustained bullish momentum",
-      "US-Japan 10Y spread expansion supports carry trade flows despite geopolitical noise",
-      "Key resistance at 161.95 (YTD high) in focus; dip-buying toward 159.90 MA20 favored"
+      "Risk aversion underpins broad dollar strength into year-end.",
+      "Price trades above MA20 at 159.9552490234375 with RSI-14 at 79.69, indicating overbought conditions.",
+      "Tactical bias favors dip entries toward the 20-day moving average with stops below the trendline."
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "USD/JPY extends gains above MA20 as yield spreads widen; CPI print dictates next leg toward 161.95 resistance.",
+    "excerpt": "USD/JPY extends gains above MA20 on risk aversion; RSI-14 at 79.69 is overbought, favoring selective dip entries.",
     "pair": "USD/JPY",
     "status": "BUY",
-    "comment": "Bullish structure intact above MA20 with yield spread support; CPI upside asymmetry favors long with defined risk.",
-    "entry": "160.10",
-    "tp": "161.95",
+    "comment": "Trend intact above MA20; overbought RSI favors dip entry rather than chase.",
+    "entry": "159.96",
+    "tp": "162.00",
     "sl": "159.50",
-    "reliability": "HIGH"
+    "reliability": "MEDIUM"
   },
   "STOCKS": {
-    "title": "[S&P 500] DOWN: Price Below MA20 with RSI Below 50, News Shows Dispersion",
-    "date": "2026-12-10 21:54",
+    "title": "[S&P 500] DOWN: Price Below MA20 Amid Tech Selloff and Fed Policy Uncertainty",
+    "date": "2026-12-11 16:57",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
     "prediction_direction": "DOWN",
-    "recommended_broker": "[]",
+    "recommended_broker": "Interactive Brokers",
     "tldr_points": [
-      "Price is below MA20 with RSI-14 below 50",
-      "MA20 at 7322.4939453125 is the immediate resistance",
-      "News flow is stock-dispersion heavy, favoring a tactical short"
+      "S&P 500 at 7046.57 trades below MA20 of 7293.85 with RSI-14 at 45.05 signaling neutral-to-bearish momentum",
+      "Nvidia-led tech rout and Asian chip weakness weigh on index despite cooler inflation print",
+      "Morgan Stanley cyclical bull thesis supports longer-term upside, but near-term Fed rate uncertainty caps rallies"
     ],
     "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "S&P 500 trades below MA20 with sub-50 RSI; news shows dispersion and tactical downside bias.",
+    "excerpt": "S&P 500 under pressure below MA20 as tech rout deepens; watch 7000 support and 7294 resistance.",
     "pair": "S&P 500",
     "status": "SELL",
-    "comment": "Price below MA20 with RSI-14 at 47.36 and fragmented news tilt short.",
-    "entry": "7258.06982421875",
-    "tp": "7193.645703125",
-    "sl": "7322.4939453125",
+    "comment": "Price below MA20 with bearish momentum and tech-sector headwinds",
+    "entry": "7200.00",
+    "tp": "6900.00",
+    "sl": "7350.00",
     "reliability": "MEDIUM"
   },
   "CRYPTO": {
-    "title": "[BTC/USD] UP: Deep Oversold RSI and Price Discount to MA20 Set Stage for Mean Reversion",
-    "date": "2026-12-10 22:08",
+    "title": "Critical Alert: BTC/USD Navigating Potential Correction Phase",
+    "date": "2026-12-11 16:58",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
-    "prediction_direction": "UP",
+    "prediction_direction": "DOWN",
     "recommended_broker": "bybit",
     "tldr_points": [
-      "BTC/USD trades 12.2% below MA20 at 48,365.25 with RSI-14 at 28.79, signaling extreme short-term oversold conditions.",
-      "Institutional tokenization and digital euro pipeline support structural demand, while dormant whale liquidity introduces episodic supply risk.",
-      "Tactical bias favors a mean-reversion rally toward the 55,064.64 MA20 zone with defined downside risk below 45,500."
+      "Interest Correlation (Approx): 0.08 (Positive)",
+      "Technical: Driven by Price 46223.15 vs MA20 54296.67",
+      "Liquidity: Targets based on Upper Band 67818.83 / Lower Band 40774.51 / Recent High 64478.36 / Recent Low 40863.93"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "Oversold BTC/USD tests mean-reversion toward MA20 as institutional tokenization and digital euro developments underpin structural demand.",
+    "excerpt": "Today's AI analysis outlines the execution plan for BTC/USD around Price 46223.15, RSI(27.34), and MA20(54296.67).",
     "pair": "BTC/USD",
-    "status": "BUY",
-    "comment": "Deeply oversold RSI and price discount to MA20 present a tactical mean-reversion long with defined risk below 45,500.",
-    "entry": "48365.25",
-    "tp": "55064.65",
-    "sl": "45500.00",
+    "status": "NEUTRAL",
+    "comment": "Today's AI analysis outlines the execution plan for BTC/USD around Price 46223.15, RSI(27.34), and MA20(54296.67).",
+    "entry": "---",
+    "tp": "---",
+    "sl": "---",
     "reliability": "MEDIUM"
   }
 }
