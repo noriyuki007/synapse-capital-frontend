@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "[USD/JPY] UP: Risk Aversion Supports Dollar Despite Overextended RSI",
-    "date": "2026-12-11 16:55",
+    "title": "USD/JPY: AI Analysis Identifies High-Probability Bullish Scenario",
+    "date": "2026-12-12 10:08",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "tldr_points": [
-      "Risk aversion underpins broad dollar strength into year-end.",
-      "Price trades above MA20 at 159.9552490234375 with RSI-14 at 79.69, indicating overbought conditions.",
-      "Tactical bias favors dip entries toward the 20-day moving average with stops below the trendline."
+      "Interest Correlation (Approx): -0.01 (Negative)",
+      "Technical: Driven by Price 161.56 vs MA20 159.97",
+      "Liquidity: Targets based on Upper Band 161.54 / Lower Band 158.41 / Recent High 161.72 / Recent Low 158.54"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "USD/JPY extends gains above MA20 on risk aversion; RSI-14 at 79.69 is overbought, favoring selective dip entries.",
+    "excerpt": "Today's AI analysis outlines the execution plan for USD/JPY around Price 161.56, RSI(81.35), and MA20(159.97).",
     "pair": "USD/JPY",
-    "status": "BUY",
-    "comment": "Trend intact above MA20; overbought RSI favors dip entry rather than chase.",
-    "entry": "159.96",
-    "tp": "162.00",
-    "sl": "159.50",
+    "status": "NEUTRAL",
+    "comment": "Today's AI analysis outlines the execution plan for USD/JPY around Price 161.56, RSI(81.35), and MA20(159.97).",
+    "entry": "---",
+    "tp": "---",
+    "sl": "---",
     "reliability": "MEDIUM"
   },
   "STOCKS": {
-    "title": "[S&P 500] DOWN: Price Below MA20 Amid Tech Selloff and Fed Policy Uncertainty",
-    "date": "2026-12-11 16:57",
+    "title": "[S&P 500] DOWN: Price Below MA20 Amid Bearish Sentiment and Macro Headwinds",
+    "date": "2026-12-12 10:27",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
     "prediction_direction": "DOWN",
     "recommended_broker": "Interactive Brokers",
     "tldr_points": [
-      "S&P 500 at 7046.57 trades below MA20 of 7293.85 with RSI-14 at 45.05 signaling neutral-to-bearish momentum",
-      "Nvidia-led tech rout and Asian chip weakness weigh on index despite cooler inflation print",
-      "Morgan Stanley cyclical bull thesis supports longer-term upside, but near-term Fed rate uncertainty caps rallies"
+      "S&P 500 trades below its 20‑day moving average",
+      "Bearish sentiment and heavy institutional selling dominate order flow",
+      "Technical outlook points to further downside toward 6900‑7000"
     ],
     "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "S&P 500 under pressure below MA20 as tech rout deepens; watch 7000 support and 7294 resistance.",
+    "excerpt": "S&P 500 trades below MA20 with bearish sentiment; price pressure likely to persist.",
     "pair": "S&P 500",
-    "status": "SELL",
-    "comment": "Price below MA20 with bearish momentum and tech-sector headwinds",
-    "entry": "7200.00",
-    "tp": "6900.00",
-    "sl": "7350.00",
-    "reliability": "MEDIUM"
-  },
-  "CRYPTO": {
-    "title": "Critical Alert: BTC/USD Navigating Potential Correction Phase",
-    "date": "2026-12-11 16:58",
-    "genre": "CRYPTO",
-    "target_pair": "BTC/USD",
-    "prediction_direction": "DOWN",
-    "recommended_broker": "bybit",
-    "tldr_points": [
-      "Interest Correlation (Approx): 0.08 (Positive)",
-      "Technical: Driven by Price 46223.15 vs MA20 54296.67",
-      "Liquidity: Targets based on Upper Band 67818.83 / Lower Band 40774.51 / Recent High 64478.36 / Recent Low 40863.93"
-    ],
-    "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "Today's AI analysis outlines the execution plan for BTC/USD around Price 46223.15, RSI(27.34), and MA20(54296.67).",
-    "pair": "BTC/USD",
     "status": "NEUTRAL",
-    "comment": "Today's AI analysis outlines the execution plan for BTC/USD around Price 46223.15, RSI(27.34), and MA20(54296.67).",
+    "comment": "S&P 500 trades below MA20 with bearish sentiment; price pressure likely to persist.",
     "entry": "---",
     "tp": "---",
     "sl": "---",
+    "reliability": "MEDIUM"
+  },
+  "CRYPTO": {
+    "title": "[BTC/USD] UP: Oversold RSI and MA20 Rejection Offer Tactical Long",
+    "date": "2026-12-12 10:30",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "UP",
+    "recommended_broker": "bybit",
+    "tldr_points": [
+      "BTC/USD is below MA20 with RSI-14 at 29.4, leaving oversold conditions.",
+      "Fundamental catalysts are mixed: miner strain, ETF pullback, and trust concerns, but a fast recovery is cited.",
+      "Tactical bias is long toward MA20 at 54359.78 with explicit risk control."
+    ],
+    "chart_image": "/images/market-analysis-crypto.png",
+    "excerpt": "BTC/USD below MA20 with oversold RSI; mixed headlines set up a bounce toward 54,359.78.",
+    "pair": "BTC/USD",
+    "status": "BUY",
+    "comment": "Oversold RSI and MA20 rejection offer a tactical long toward 54359.78 with tight risk control.",
+    "entry": "47485.30078125",
+    "tp": "54359.7779296875",
+    "sl": "46500.00000000",
     "reliability": "MEDIUM"
   }
 }
