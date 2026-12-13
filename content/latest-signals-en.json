@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "[USD/JPY] UP: AI Detects Support at MA20 as Fundamentals Turn Bullish",
-    "date": "2026-12-13 08:41",
+    "title": "[USD/JPY] UP: 本日のAI解析 Detects MA20 Support as Hawkish Fed Supports Dip-Buying",
+    "date": "2026-12-13 20:32",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "tldr_points": [
-      "Price holds above MA20 indicating bullish bias",
-      "RSI overbought but fundamentals support upside",
-      "Target 162.00 with stop at MA20"
+      "USD/JPY at 161.56 trades 1.59 above MA20 at 159.97, with trend structure bullish despite RSI at 81.35.",
+      "Hawkish Fed rhetoric and broad USD strength support dip-buying ahead of US retail sales and three central bank decisions.",
+      "Buy limit at 160.30 targets 163.80, with invalidation below MA20 at 159.20."
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "USD/JPY bullish as price holds above MA20; RSI overbought but fundamentals support upside toward 162.",
+    "excerpt": "USD/JPY above MA20 at 161.56: hawkish Fed supports dip-buying as extreme RSI limits chasing into event risk.",
     "pair": "USD/JPY",
-    "status": "NEUTRAL",
-    "comment": "USD/JPY bullish as price holds above MA20; RSI overbought but fundamentals support upside toward 162.",
-    "entry": "---",
-    "tp": "---",
-    "sl": "---",
+    "status": "BUY",
+    "comment": "BUY on dip toward MA20 support as price remains above 159.97 and hawkish Fed rhetoric supports USD/JPY, with extreme RSI requiring pullback entry.",
+    "entry": "160.30",
+    "tp": "163.80",
+    "sl": "159.20",
     "reliability": "MEDIUM"
   },
   "STOCKS": {
-    "title": "[S&P 500] DOWN: MA20 resistance caps rally as bear warnings intensify",
-    "date": "2026-12-13 08:43",
+    "title": "[S&P 500] UP: Price Below MA20, RSI-14 Holds, Buyers Target MA20",
+    "date": "2026-12-13 20:34",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
-    "prediction_direction": "DOWN",
-    "recommended_broker": "Goldman Sachs",
+    "prediction_direction": "UP",
+    "recommended_broker": "[]",
     "tldr_points": [
-      "Price below MA20 with non-extreme RSI",
-      "BofA 4-of-10 bear warnings flashing red",
-      "Defensive rotation into Cloud 9 havens (+23% YTD) caps broad upside"
+      "Price below MA20; RSI-14 holds at 57.35",
+      "MA20 at 7267.54 is immediate upside target",
+      "News includes crash/pattern headlines; prepare for 2027 catalysts"
     ],
     "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "S&P 500 at 7066 tests MA20 support amid BofA's 4-of-10 bear warnings; defensive rotation into Cloud 9 havens (+23% YTD) caps upside.",
+    "excerpt": "S&P 500 pulls back below MA20; RSI-14 holds as price trends toward MA20 resistance. Monitor reclaim.",
     "pair": "S&P 500",
     "status": "NEUTRAL",
-    "comment": "S&P 500 at 7066 tests MA20 support amid BofA's 4-of-10 bear warnings; defensive rotation into Cloud 9 havens (+23% YTD) caps upside.",
+    "comment": "S&P 500 pulls back below MA20; RSI-14 holds as price trends toward MA20 resistance. Monitor reclaim.",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
   "CRYPTO": {
-    "title": "[BTC/USD] UP: Oversold RSI & ETF Inflow Reversal Signal Tactical Bounce",
-    "date": "2026-12-13 09:08",
+    "title": "[BTC/USD] UP: Oversold RSI and ETF Inflows Converge at MA20 Support",
+    "date": "2026-12-13 20:46",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "UP",
     "recommended_broker": "bybit",
     "tldr_points": [
-      "RSI-14 at 30.28 signals extreme oversold conditions ripe for mean reversion",
-      "Bitcoin ETFs record $571M weekly inflow, breaking six-week outflow streak",
-      "Price trades 11.2% below MA20 (53,655), offering defined risk/reward for longs"
+      "ETF inflows signal renewed institutional demand despite macro headwinds",
+      "RSI oversold condition suggests near-term bounce potential toward MA20",
+      "Price below MA20 requires break of 52974 for trend reversal"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "Oversold technicals converge with renewed ETF demand to support a tactical long setup targeting MA20 reclaim.",
+    "excerpt": "BTC/USD at 47607.87 below MA20 52973.89, RSI-14 28.70, $571M ETF inflows weekly, Fed Waller trust dependency amid macro skepticism.",
     "pair": "BTC/USD",
     "status": "BUY",
-    "comment": "Oversold RSI + ETF inflow reversal + order-book vacuum create asymmetric long setup targeting MA20 reclaim.",
-    "entry": "48100",
-    "tp": "53650",
-    "sl": "46300",
+    "comment": "Oversold RSI and ETF inflows support reversal toward MA20",
+    "entry": "47607.87",
+    "tp": "52973.89",
+    "sl": "46200.00",
     "reliability": "MEDIUM"
   }
 }

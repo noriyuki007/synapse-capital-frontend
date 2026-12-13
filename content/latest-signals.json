@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "[USD/JPY] DOWN: RSI81.35の過熱とMA20乖離拡大に伴う短期調整局面を想定",
-    "date": "2026-12-13 08:41",
+    "title": "[USD/JPY] UP: Fedタカ派姿勢とMA20サポートを背景に買い優位を維持",
+    "date": "2026-12-13 20:32",
     "genre": "FX",
     "target_pair": "USD/JPY",
-    "prediction_direction": "DOWN",
+    "prediction_direction": "UP",
     "recommended_broker": "dmm-fx",
     "tldr_points": [
-      "USD/JPYは161.56円でMA20を約1.59円上回り買われ過ぎ圏に到達",
-      "Fedの利上げ示唆でドル高基調は維持されるも原油急落と重要イベントを前に調整リスクが増大",
-      "162.00円前後での戻り売りを基本戦術としTP160.00円、SL162.35円を設定"
+      "Fedのタカ派発言と米小売売上高を前にドル買いが優位",
+      "RSI81.35は買い疲れを示唆しMA20付近での押し目買いが有効",
+      "dmm-fxの深い流動性を活用した厳格リスク管理でのエントリーを推奨"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "USD/JPYは161.56円とMA20を大きく上回りRSI81.35で過熱している。Fedの利上げ示唆はドルを下支えするも、原油急落と来週の米小売売上高・中銀会合を前に短期調整売りを優先し、MA20の159.97円への回帰を想定する。",
+    "excerpt": "Fedのタカ派姿勢を背景にUSD/JPYは買い優位。RSI81.35の買い過ぎを受けMA20付近（159.97）での押し目買いを推奨。",
     "pair": "USD/JPY",
-    "status": "SELL",
-    "comment": "RSI81.35の過熱とMA20からの乖離拡大により短期調整売りを想定",
-    "entry": "161.56",
-    "tp": "160.00",
-    "sl": "162.35",
-    "reliability": "MEDIUM"
-  },
-  "STOCKS": {
-    "title": "[S&P 500] FLAT: MA20未満の圧力とRSI(14)57.3の中立整理",
-    "date": "2026-12-13 08:43",
-    "genre": "STOCKS",
-    "target_pair": "S&P 500",
-    "prediction_direction": "FLAT",
-    "recommended_broker": "[]",
-    "tldr_points": [
-      "価格がMA20未満で短期圧力が残る",
-      "RSI(14)は57.3で中立、過熱なし",
-      "ベアリスク警報と相対強勢が対立"
-    ],
-    "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "S&P 500は現在の価格がMA20未満で、RSI(14)が57.3の正直な範囲圏内にある。ベアリスク警報とCloud 9優位の強さが対立し、方向感のない押し引きが続く。マクロリスク、実績相関、板動向を考慮すると、押し引きの要約。",
-    "pair": "S&P 500",
     "status": "NEUTRAL",
-    "comment": "価格がMA20未満、RSI(14)が57.3で中立。ベアリスク警報と狭い相対強勢が対立",
-    "entry": "7066.169921875",
-    "tp": "7267.541943359375",
-    "sl": "6900.00",
-    "reliability": "MEDIUM"
-  },
-  "CRYPTO": {
-    "title": "[BTC/USD] DOWN: MA20割れとRSI売られすぎ圏域、短期トレンドは弱気を維持",
-    "date": "2026-12-13 09:08",
-    "genre": "CRYPTO",
-    "target_pair": "BTC/USD",
-    "prediction_direction": "DOWN",
-    "recommended_broker": "bitflyer",
-    "tldr_points": [
-      "BTC/USDはMA20を大幅に下回り短期トレンドは弱気、RSI30.28は売られすぎ圏域",
-      "ビットコインETFは6週間ぶりの週次流入5.71億ドルを記録、ファンダメンタルズの下支えは限定的",
-      "MA20付近までの戻り売りを推奨し、流動性の観点から[bitflyer]の利用を検討する"
-    ],
-    "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "BTC/USDは47624.14でMA20を下回り、RSIは30.28と売られすぎ圏域。マクロとテクニカルの整合性から短期は下方リスクが優位。",
-    "pair": "BTC/USD",
-    "status": "NEUTRAL",
-    "comment": "BTC/USDは47624.14でMA20を下回り、RSIは30.28と売られすぎ圏域。マクロとテクニカルの整合性から短期は下方リスクが優位。",
+    "comment": "Fedのタカ派姿勢を背景にUSD/JPYは買い優位。RSI81.35の買い過ぎを受けMA20付近（159.97）での押し目買いを推奨。",
     "entry": "---",
     "tp": "---",
     "sl": "---",
+    "reliability": "MEDIUM"
+  },
+  "STOCKS": {
+    "title": "[S&P 500] DOWN: 価格はMA20を下回り、テクニカル弱含みを示唆",
+    "date": "2026-12-13 20:34",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "DOWN",
+    "recommended_broker": "",
+    "tldr_points": [
+      "S&P 500は7066.17でMA20（7267.54）を下回り、短期トレンドは弱含み",
+      "RSI(14)は57.34で中立域、過売りシグナルは不在",
+      "MA20付近の戻りを売り、7350を損切り、6950を利確とする戦略を推奨"
+    ],
+    "chart_image": "/images/market-analysis-stocks.png",
+    "excerpt": "S&P 500は現在7066.17でMA20の7267.54を下回っており、短期トレンドは弱含みである。RSI(14)は57.34で中立域に留まり、過売りを示すシグナルは不在である。本レポートでは、MA20付近までの戻りを売り、7350を損切り、6950を利確とする具体的トレーディング戦略を提示する。",
+    "pair": "S&P 500",
+    "status": "NEUTRAL",
+    "comment": "S&P 500は現在7066.17でMA20の7267.54を下回っており、短期トレンドは弱含みである。RSI(14)は57.34で中立域に留まり、過売りを示すシグナルは不在である。本レポートでは、MA20付近までの戻りを売り、7350を損切り、6950を利確とする具体的トレーディング戦略を提示する。",
+    "entry": "---",
+    "tp": "---",
+    "sl": "---",
+    "reliability": "MEDIUM"
+  },
+  "CRYPTO": {
+    "title": "[BTC/USD] UP: MA20割れの反発と強気ファンダメンタルズの整合性確認",
+    "date": "2026-12-13 20:46",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "UP",
+    "recommended_broker": "bitflyer",
+    "tldr_points": [
+      "BTC/USDはMA20割れ後、超売RSI(14)=28.7を背景に上方向バイナリを検討。",
+      "ETF週流入$571Mと暗号資数の最高優先化を強気材料とする。",
+      "47650エントリー、51000/52973.89目標、47000ストップを提示。"
+    ],
+    "chart_image": "/images/market-analysis-crypto.png",
+    "excerpt": "BTC/USDはMA20（52973.89）を約5366.02下回りRSI(14)=28.7051で超売。ETF週流入$571Mと暗号資数優先を材料に、47650押し目・51000目標・47000停止を提示。",
+    "pair": "BTC/USD",
+    "status": "BUY",
+    "comment": "MA20割れ後の押し目反発とETF流入・暗号優先を強気材料とした上方向バイナリ",
+    "entry": "47650.00",
+    "tp": "51000.00 / 52973.887109375",
+    "sl": "47000.00",
     "reliability": "MEDIUM"
   }
 }
