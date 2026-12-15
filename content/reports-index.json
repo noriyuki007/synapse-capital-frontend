@@ -1,5 +1,77 @@
 [
   {
+    "id": "2026-12-15-crypto-ja",
+    "date": "2026-12-15 13:37",
+    "title": "BTC/USD：AI解析が示す下落シナリオと防御的ポジション管理",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "DOWN",
+    "recommended_broker": "bitflyer",
+    "excerpt": "本日のAI解析では、BTC/USDの現在価格 44846.99、RSI(26.56)、MA20(52227.74)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-15-crypto-en",
+    "date": "2026-12-15 13:37",
+    "title": "[BTC/USD] DOWN: Price Below MA20 as Macro Headwinds Persist",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "DOWN",
+    "recommended_broker": "bybit",
+    "excerpt": "BTC/USD below MA20 with oversold RSI; macro headlines tilted bearish; downside plan toward 44.8k support.",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
+    "id": "2026-12-15-stocks-ja",
+    "date": "2026-12-15 13:29",
+    "title": "S&P 500：AI解析が示す下落シナリオと防御的ポジション管理",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "DOWN",
+    "recommended_broker": "",
+    "excerpt": "本日のAI解析では、S&P 500の現在価格 6984.58、RSI(34.51)、MA20(7238.69)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-15-stocks-en",
+    "date": "2026-12-15 13:29",
+    "title": "[S&P 500] UP: Price Below MA20 with RSI(14) Weak, Futures Advance and Oracle Rise Suggest Reclaim Attempt",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "UP",
+    "recommended_broker": "[]",
+    "excerpt": "The S&P 500 below MA20, RSI 34.5; futures advance and Oracle rise favor a short-term tactical bid toward MA20.",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
+    "id": "2026-12-15-fx-ja",
+    "date": "2026-12-15 13:27",
+    "title": "USD/JPY：AI解析が示す上昇シナリオと戦略的リスク管理",
+    "genre": "FX",
+    "target_pair": "USD/JPY",
+    "prediction_direction": "UP",
+    "recommended_broker": "dmm-fx",
+    "excerpt": "本日のAI解析では、USD/JPYの現在価格 161.76、RSI(78.61)、MA20(160.17)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-15-fx-en",
+    "date": "2026-12-15 13:27",
+    "title": "[USD/JPY] UP: Buy the Dip at MA20 Despite Overbought RSI at 78.6",
+    "genre": "FX",
+    "target_pair": "USD/JPY",
+    "prediction_direction": "UP",
+    "recommended_broker": "xm-trading",
+    "excerpt": "USD/JPY stays bullish above MA20 at 160.17 despite RSI 78.6 overbought; buy pullbacks near MA20 with tight risk control.",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
     "id": "2026-12-14-crypto-ja",
     "date": "2026-12-14 15:12",
     "title": "BTC/USD戦略：ベア相場におけるドローダウン極小化プロトコル",
@@ -80,7 +152,7 @@
     "prediction_direction": "UP",
     "recommended_broker": "bitflyer",
     "excerpt": "BTC/USDはMA20（52973.89）を約5366.02下回りRSI(14)=28.7051で超売。ETF週流入$571Mと暗号資数優先を材料に、47650押し目・51000目標・47000停止を提示。",
-    "result": "PENDING",
+    "result": "MISS",
     "locale": "ja"
   },
   {
@@ -92,7 +164,7 @@
     "prediction_direction": "UP",
     "recommended_broker": "bybit",
     "excerpt": "BTC/USD at 47607.87 below MA20 52973.89, RSI-14 28.70, $571M ETF inflows weekly, Fed Waller trust dependency amid macro skepticism.",
-    "result": "PENDING",
+    "result": "MISS",
     "locale": "en"
   },
   {
@@ -140,7 +212,7 @@
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "excerpt": "USD/JPY above MA20 at 161.56: hawkish Fed supports dip-buying as extreme RSI limits chasing into event risk.",
-    "result": "PENDING",
+    "result": "HIT",
     "locale": "en"
   },
   {
