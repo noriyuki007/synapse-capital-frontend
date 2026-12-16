@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "[USD/JPY] DOWN: RSI 80.19 Signals Exhaustion Above MA20 as Dollar Headwinds Mount",
-    "date": "2026-12-16 12:27",
+    "title": "Tactical Intelligence: USD/JPY Positioning for Growth Phase",
+    "date": "2026-12-17 03:39",
     "genre": "FX",
     "target_pair": "USD/JPY",
-    "prediction_direction": "DOWN",
+    "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "tldr_points": [
-      "USD/JPY at 161.91 is 1.63 points above MA20 at 160.29 with RSI at 80.19, indicating overbought exhaustion.",
-      "Gold undervaluation sentiment and projected 876 tonnes of central bank buying in 2027 cap structural USD upside.",
-      "Tactical strategy is short toward MA20 support with entry at 161.91, target at 160.29, and stop-loss at 162.70."
+      "Interest Correlation (Approx): -0.02 (Negative)",
+      "Technical: Driven by Price 162.21 vs MA20 160.30",
+      "Liquidity: Targets based on Upper Band 162.32 / Lower Band 158.28 / Recent High 162.26 / Recent Low 158.54"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "USD/JPY at 161.91 sits 1.63 above MA20 with RSI 80.19 in overbought territory, favoring a tactical short toward 160.29.",
+    "excerpt": "Today's AI analysis outlines the execution plan for USD/JPY around Price 162.21, RSI(81.45), and MA20(160.30).",
     "pair": "USD/JPY",
-    "status": "SELL",
-    "comment": "RSI at 80.19 and a 1.63-point premium to MA20 at 160.29 signal overbought exhaustion favoring a pullback.",
-    "entry": "161.91",
-    "tp": "160.29",
-    "sl": "162.70",
-    "reliability": "MEDIUM"
-  },
-  "STOCKS": {
-    "title": "S&P 500 Strategy: Defense and Risk Mitigation in Downtrend",
-    "date": "2026-12-16 12:29",
-    "genre": "STOCKS",
-    "target_pair": "S&P 500",
-    "prediction_direction": "DOWN",
-    "recommended_broker": "",
-    "tldr_points": [
-      "Interest Correlation (Approx): 0.39 (Positive)",
-      "Technical: Driven by Price 6893.46 vs MA20 7212.53",
-      "Liquidity: Targets based on Upper Band 7527.59 / Lower Band 6897.47 / Recent High 7427.36 / Recent Low 6882.66"
-    ],
-    "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "Today's AI analysis outlines the execution plan for S&P 500 around Price 6893.46, RSI(32.32), and MA20(7212.53).",
-    "pair": "S&P 500",
     "status": "NEUTRAL",
-    "comment": "Today's AI analysis outlines the execution plan for S&P 500 around Price 6893.46, RSI(32.32), and MA20(7212.53).",
+    "comment": "Today's AI analysis outlines the execution plan for USD/JPY around Price 162.21, RSI(81.45), and MA20(160.30).",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
+  "STOCKS": {
+    "title": "[S&P 500] DOWN: Price below MA20 and RSI signals weakness amid mixed news flow",
+    "date": "2026-12-17 03:46",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "DOWN",
+    "recommended_broker": "",
+    "tldr_points": [
+      "S&P 500 trades below its 20‑day MA with RSI near 38, indicating bearish bias",
+      "Retail sales data and chipmaker bounce provide short‑term catalysts for intraday gains",
+      "Technical resistance at 7193 and support near 6800 shape the near‑term outlook"
+    ],
+    "chart_image": "/images/market-analysis-stocks.png",
+    "excerpt": "S&P 500 trades below MA20 with RSI 38, eyes downside despite intraday rally on retail sales.",
+    "pair": "S&P 500",
+    "status": "SELL",
+    "comment": "Price below MA20 and RSI 38 indicate bearish momentum despite intraday gains.",
+    "entry": "6950",
+    "tp": "6700",
+    "sl": "7200",
+    "reliability": "HIGH"
+  },
   "CRYPTO": {
-    "title": "[BTC/USD] UP: Oversold RSI & Institutional Adoption Offset Quantum Fears",
-    "date": "2026-12-16 12:33",
+    "title": "[BTC/USD] DOWN: Price Below MA20, Oversold RSI, ETF Outflows and Quantum Supply Shock",
+    "date": "2026-12-17 03:48",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
-    "prediction_direction": "UP",
+    "prediction_direction": "DOWN",
     "recommended_broker": "bybit",
     "tldr_points": [
-      "RSI at 26.2 signals extreme oversold condition ripe for mean reversion",
-      "SEC no-action letter for WisdomTree ETF validates institutional tokenization pipeline",
-      "Price 13% below MA20 offers favorable risk/reward for tactical long"
+      "BTC/USD trades below MA20 with oversold RSI",
+      "ETF outflows and structural supply shocks reduce demand conviction",
+      "Trade the breakdown with target 42,800.00 and stop-loss 44,000.00"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "BTC/USD tests critical support at $44.7K with RSI deeply oversold; institutional catalysts provide fundamental floor for counter-trend rally.",
+    "excerpt": "BTC/USD below MA20 with oversold RSI as ETF outflows and quantum supply shocks weigh.",
     "pair": "BTC/USD",
-    "status": "BUY",
-    "comment": "Oversold RSI at 26.2 with institutional catalysts supports mean reversion toward MA20",
-    "entry": "44700",
-    "tp": "48500",
-    "sl": "43800",
+    "status": "NEUTRAL",
+    "comment": "BTC/USD below MA20 with oversold RSI as ETF outflows and quantum supply shocks weigh.",
+    "entry": "---",
+    "tp": "---",
+    "sl": "---",
     "reliability": "MEDIUM"
   }
 }
