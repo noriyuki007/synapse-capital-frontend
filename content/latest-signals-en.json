@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "USD/JPY: AI Analysis Identifies High-Probability Bullish Scenario",
-    "date": "2026-12-18 12:52",
+    "title": "[USD/JPY] UP: Fed Restrictive Bias Outweighs BOJ Hawkish Disappointment as Price Holds Above MA20",
+    "date": "2026-12-18 23:40",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "tldr_points": [
-      "Interest Correlation (Approx): 0.01 (Positive)",
-      "Technical: Driven by Price 161.07 vs MA20 160.49",
-      "Liquidity: Targets based on Upper Band 162.54 / Lower Band 158.43 / Recent High 162.19 / Recent Low 158.66"
+      "Fed official Williams advocates more restrictive policy, supporting USD strength.",
+      "BOJ rate hike disappointed hawks as Ueda signaled cautious pacing, weakening JPY support.",
+      "USD/JPY trades at 161.64 above MA20 at 160.52, but RSI-14 at 71.46 indicates overbought conditions."
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "Today's AI analysis outlines the execution plan for USD/JPY around Price 161.07, RSI(63.91), and MA20(160.49).",
+    "excerpt": "USD/JPY biases upward on Fed hawkishness and BOJ dovish surprise; price holds MA20 but RSI-14 is overbought at 161.64.",
     "pair": "USD/JPY",
     "status": "NEUTRAL",
-    "comment": "Today's AI analysis outlines the execution plan for USD/JPY around Price 161.07, RSI(63.91), and MA20(160.49).",
+    "comment": "USD/JPY biases upward on Fed hawkishness and BOJ dovish surprise; price holds MA20 but RSI-14 is overbought at 161.64.",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
   "STOCKS": {
-    "title": "[S&P 500] FLAT: Triple Witching Volatility Masks Support at MA20 Amid Mixed Earnings Reaction",
-    "date": "2026-12-18 12:54",
+    "title": "S&P 500: Range-Bound Cautiousness and Tactical Execution",
+    "date": "2026-12-18 23:48",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
     "prediction_direction": "FLAT",
-    "recommended_broker": "https://t.ly/AvaTrade_Reviews",
+    "recommended_broker": "",
     "tldr_points": [
-      "Price holds 8.75 pts above MA20 (7187.86) with RSI-14 at 45.15 signaling neutral momentum",
-      "Triple witching expiration Friday amplifies gamma-driven churn; Micron post-earnings slide highlights selective pressure",
-      "Ackman bottom call and 150-year rarity signal offer narrative support but lack actionable timing precision"
+      "Interest Correlation (Approx): 0.46 (Positive)",
+      "Technical: Driven by Price 7220.65 vs MA20 7190.10",
+      "Liquidity: Targets based on Upper Band 7510.80 / Lower Band 6869.40 / Recent High 7427.36 / Recent Low 6882.66"
     ],
     "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "S&P 500 consolidates above MA20 into triple witching; RSI neutral, mixed earnings reaction demands range-bound stance.",
+    "excerpt": "Today's AI analysis outlines the execution plan for S&P 500 around Price 7220.65, RSI(43.90), and MA20(7190.10).",
     "pair": "S&P 500",
     "status": "NEUTRAL",
-    "comment": "Range-bound into triple witching; long bias only at put-wall support 7150-7170 with tight risk.",
-    "entry": "7165",
-    "tp": "7220",
-    "sl": "7135",
+    "comment": "Today's AI analysis outlines the execution plan for S&P 500 around Price 7220.65, RSI(43.90), and MA20(7190.10).",
+    "entry": "---",
+    "tp": "---",
+    "sl": "---",
     "reliability": "MEDIUM"
   },
   "CRYPTO": {
-    "title": "[BTC/USD] UP: Oversold RSI & Extreme Bearish Positioning Signal Contrarian Bounce",
-    "date": "2026-12-18 12:57",
+    "title": "[BTC/USD] DOWN: Price Below MA20, RSI Near Neutral as Dormant Whales Surface",
+    "date": "2026-12-18 23:52",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
-    "prediction_direction": "UP",
+    "prediction_direction": "DOWN",
     "recommended_broker": "bybit",
     "tldr_points": [
-      "RSI at 34.5 signals oversold conditions with price 10.4% below MA20",
-      "JPMorgan flags 'extremely bearish' positioning — historical contrarian buy signal",
-      "Tokenized asset growth (+65%) diverges from BTC decline (-32%), suggesting structural bid"
+      "MA20 resistance caps upside near $49.2k",
+      "Dormant $92M BTC movement signals potential distribution",
+      "Japan stablecoin tax easing provides modest onchain circulation boost"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "BTC/USD tests critical oversold zone as extreme bearish positioning and tokenization tailwinds argue for a mean-reversion bounce toward MA20.",
+    "excerpt": "BTC tests MA20 support at $44.8k amid mixed fundamentals and RSI near neutral.",
     "pair": "BTC/USD",
-    "status": "BUY",
-    "comment": "Oversold RSI, extreme bearish positioning, and tokenization divergence support contrarian long toward MA20.",
-    "entry": "46500",
-    "tp": "49880",
-    "sl": "42300",
+    "status": "NEUTRAL",
+    "comment": "BTC tests MA20 support at $44.8k amid mixed fundamentals and RSI near neutral.",
+    "entry": "---",
+    "tp": "---",
+    "sl": "---",
     "reliability": "MEDIUM"
   }
 }
