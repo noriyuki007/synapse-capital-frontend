@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "USD/JPY：AI解析が示す上昇シナリオと戦略的リスク管理",
-    "date": "2026-12-18 05:17",
+    "title": "[USD/JPY] DOWN: BOJタカ派利上げとMA20割れリスクを背景に戻り売りが優位",
+    "date": "2026-12-18 12:52",
     "genre": "FX",
     "target_pair": "USD/JPY",
-    "prediction_direction": "UP",
+    "prediction_direction": "DOWN",
     "recommended_broker": "dmm-fx",
     "tldr_points": [
-      "金利相関（近似）: -0.05で負相関傾向",
-      "テクニカル: 現在価格 161.49 と MA20 160.39 の位置関係が主導",
-      "需給: 上限帯 162.35 / 下限帯 158.42 / 直近高値 162.25 / 直近安値 158.54 によるターゲット設計"
+      "日銀が政策金利を1.50%に引き上げ、追加利上げを示唆",
+      "USD/JPYは161.10付近での失売りを継続し、MA20を下回るリスクが高まる",
+      "RSIは63.9で過熱感は限定的、戻り売りが優位"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "本日のAI解析では、USD/JPYの現在価格 161.49、RSI(74.14)、MA20(160.39)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "excerpt": "日銀が政策金利を1.50%に引き上げ、追加利上げを示唆。USD/JPYは円高圧力にさらされ、MA20割れリスクが高まっている。テクニカルとファンダメンタルズの整合性から、戻り売り戦略が有効。",
     "pair": "USD/JPY",
+    "status": "SELL",
+    "comment": "BOJ追加利上げ観測と円高トレンドを背景に、戻り売りが優位",
+    "entry": "161.30",
+    "tp": "160.50",
+    "sl": "161.70",
+    "reliability": "MEDIUM"
+  },
+  "STOCKS": {
+    "title": "S&P 500：レンジ圏内での警戒感とプロフェッショナル実行戦略",
+    "date": "2026-12-18 12:54",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "FLAT",
+    "recommended_broker": "",
+    "tldr_points": [
+      "金利相関（近似）: 0.49で正相関傾向",
+      "テクニカル: 現在価格 7196.60 と MA20 7187.86 の位置関係が主導",
+      "需給: 上限帯 7508.29 / 下限帯 6867.43 / 直近高値 7427.36 / 直近安値 6882.66 によるターゲット設計"
+    ],
+    "chart_image": "/images/market-analysis-stocks.png",
+    "excerpt": "本日のAI解析では、S&P 500の現在価格 7196.60、RSI(45.15)、MA20(7187.86)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "pair": "S&P 500",
     "status": "NEUTRAL",
-    "comment": "本日のAI解析では、USD/JPYの現在価格 161.49、RSI(74.14)、MA20(160.39)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "comment": "本日のAI解析では、S&P 500の現在価格 7196.60、RSI(45.15)、MA20(7187.86)を軸に、金利相関と需給帯から実行プランを整理する。",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
-  "STOCKS": {
-    "title": "[S&P 500] UP: MA20での反発と強気ファンダメンタルズの整合性を確認",
-    "date": "2026-12-18 05:21",
-    "genre": "STOCKS",
-    "target_pair": "S&P 500",
-    "prediction_direction": "UP",
-    "recommended_broker": "",
-    "tldr_points": [
-      "S&P 500は現在価格7193.41でMA20を上回り、チップメーカー上振れが市場を牽引",
-      "RSI(14)は44.98と中立域で、12月の高ボラティリティリスクを踏まえレバレッジ管理が必須",
-      "MA20乖離と利下げ懸念を踏まえ、短期的な買いは限定され SL 厳守"
-    ],
-    "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "S&P 500は現在価格7193.41でMA20を上回り、チップメーカー上振れと利下げ懸念が交錯。RSI(14)44.98の板で、MA20乖離買いとリスク管理を検討する。12月の高水準ボラティリティリスクも考慮し、エントリーと損切りを明示した戦略を示す。",
-    "pair": "S&P 500",
-    "status": "BUY",
-    "comment": "MA20乖離とチップメーカー上振れを根拠に、7195.00で買い、TP 7250.00、SL 7175.00",
-    "entry": "7195.00",
-    "tp": "7250.00",
-    "sl": "7175.00",
-    "reliability": "MEDIUM"
-  },
   "CRYPTO": {
-    "title": "[BTC/USD] DOWN: MA20下方乖離7.8%と量子コンピューティング懸念による極端な弱気ポジショニングの継続",
-    "date": "2026-12-18 05:34",
+    "title": "[BTC/USD] DOWN: MA20割れ下落とJPMorganの強気 bearish ポジション",
+    "date": "2026-12-18 12:57",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "DOWN",
     "recommended_broker": "bitflyer",
     "tldr_points": [
-      "価格はMA20（49,947.61）を約7.8%下回り、下降トレンド構造が完全に優勢",
-      "JPMorganの『極端な弱気』ポジショニング診断と量子コンピューティング懸念がマルチヘッドラインとして需給を圧迫",
-      "RSI(14)37.74は弱勢圏ながら30未満には到達しておらず、44,500／43,200への下値余地を残す"
+      "BTC/USDはMA20割れ下落域で短期逆風、量縮みと資産分散懸念が強まる。",
+      "JPMorganの強気 bearish ポジションと量子リスク懸念が下押し圧力となる。",
+      "agentic financeとPost-Quantum対応は追い風だが、テクニカル確認が必要。"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "BTC/USDはMA20（49,947.61）を約7.8%下回りRSI(14)は37.74と弱勢。JPMorganが指摘する極端な弱気ポジショニングと量子コンピューティング懸念が上値を抑制し、43,200を目標とした戻り売り戦術を優先する。",
+    "excerpt": "BTC/USDはMA20割れ下落域で短期逆風、量縮みと資産分散懸念が強まる一方、量子リスク懸念とポジション極端 bearish が下押し圧力。agentic financeとPost-Quantum対応は追い風だが、テクニカル確認が必要。",
     "pair": "BTC/USD",
     "status": "SELL",
-    "comment": "MA20（49,947.61）を約7.8%下回る下降トレンド構造、RSI 37.74の弱勢モメンタム、量子懸念による極端な弱気ポジショニングの三点一致を根拠に戻り売りを継続。",
-    "entry": "46050.00",
-    "tp": "43200.00",
-    "sl": "48000.00",
+    "comment": "MA20割れ下落とJPMorganの強気 bearish ポジションを理由に下向きバイアス",
+    "entry": "44702.828125",
+    "tp": "43000.000000",
+    "sl": "45500.000000",
     "reliability": "MEDIUM"
   }
 }
