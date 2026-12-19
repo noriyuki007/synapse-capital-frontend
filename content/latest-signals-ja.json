@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "[USD/JPY] UP: MA20での反発と強気ファンダメンタルズの整合性を確認",
-    "date": "2026-12-19 05:18",
+    "title": "[USD/JPY] UP: MA20上抜けと強気ファンダメンタルズの整合性を確認",
+    "date": "2026-12-19 12:47",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "dmm-fx",
     "tldr_points": [
-      "161.69レベルでのRSIオーバーブローとMA20接近性が、短期的な調整リスクを示唆。",
-      "BMOの2027年2回利下げ観測は米ドルのハイフォーサポートを裏付け、ペアのトレンドバイアスを強化。",
-      "テクニカルブレイクとファンダメンタルズの整合性から、押し目買いの実行機会が窓開けている。"
+      "USD/JPYがMA20を明確に上回り、RSIは69.3で上昇余地を残す",
+      "米株高・ドル高のリスクオン環境とFRB利上げ見通しがドル支援",
+      "エントリー161.50、TP163.00、SL160.00でリスクリワード約3:1"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "USD/JPY 161.69にてRSI72.17、MA20上方維持。ファンダメンタルズはFedハイフォーサポートを背景に上方バイアスを示すが、オーバーロック警戒とテクニカル調整リスクを残す。",
+    "excerpt": "USD/JPYは161.50付近でMA20をブレイクし、ドル高・米株高のファンダメンタルズが上昇を後押し。買い戦略を提示。",
     "pair": "USD/JPY",
+    "status": "BUY",
+    "comment": "MA20ブレイクとドル高ファンダメンタルズが上昇を支持",
+    "entry": "161.50",
+    "tp": "163.00",
+    "sl": "160.00",
+    "reliability": "HIGH"
+  },
+  "STOCKS": {
+    "title": "[S&P 500] UP: 7300ラウンド超えとMA20サポートによる上値トライの可能性",
+    "date": "2026-12-19 12:49",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "UP",
+    "recommended_broker": "ゴールドマン・サックス証券",
+    "tldr_points": [
+      "7300ラウンドナンバー超えで上値余地あり",
+      "MA20サポートとRSI48のモメンタム整合性",
+      "AI・テック株買い継続によるリスクオン傾向"
+    ],
+    "chart_image": "/images/market-analysis-stocks.png",
+    "excerpt": "S&P 500 7300ラウンド超え、MA20サポートとRSI48で上値トライ警戒。ファンダとテクニカスの整合性から上方向を想定。",
+    "pair": "S&P 500",
     "status": "NEUTRAL",
-    "comment": "USD/JPY 161.69にてRSI72.17、MA20上方維持。ファンダメンタルズはFedハイフォーサポートを背景に上方バイアスを示すが、オーバーロック警戒とテクニカル調整リスクを残す。",
+    "comment": "S&P 500 7300ラウンド超え、MA20サポートとRSI48で上値トライ警戒。ファンダとテクニカスの整合性から上方向を想定。",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
-  "STOCKS": {
-    "title": "[S&P 500] UP: MA20乖離縮小とAIインフラ・消費財・産業集団の強さ",
-    "date": "2026-12-19 05:24",
-    "genre": "STOCKS",
-    "target_pair": "S&P 500",
-    "prediction_direction": "UP",
-    "recommended_broker": "指定ブローカー",
-    "tldr_points": [
-      "S&P 500はMA20を上抜け、AIインフラ・消費財・産業集団の強さを背景に上昇優位。",
-      "RSI(14)は47.7で中立、押し目反発と厳格リスク管理が条件。",
-      "目標7400.00、ストップ7100.00の押し目買い戦略を推奨。"
-    ],
-    "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "S&P 500は現在の価格がMA20を上抜け、AIインフラ・消費財・産業集団の強さと修正後の反発を軸に上昇を優位判断。テクニカルにはRSI(14)が中立域のため、MA20押し目買いと厳格リスク管理で推奨。",
-    "pair": "S&P 500",
-    "status": "BUY",
-    "comment": "価格がMA20を上抜け、AIインフラ・消費財・産業集団の強さと修正後の反発を考慮し、押し目買いで上昇バイアスを追求",
-    "entry": "7193.820483398437",
-    "tp": "7400.00",
-    "sl": "7100.00",
-    "reliability": "MEDIUM"
-  },
   "CRYPTO": {
-    "title": "[BTC/USD] UP: MA20での反発と強気ファンダメンタルズの整合性を確認",
-    "date": "2026-12-19 05:41",
+    "title": "[BTC/USD] FLAT: MA20を上倴に抑えられレンジ継続の蓋然性が高い",
+    "date": "2026-12-19 12:54",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
-    "prediction_direction": "UP",
+    "prediction_direction": "FLAT",
     "recommended_broker": "bitflyer",
     "tldr_points": [
-      "BTC/USDはMA20未満でRSI(14)が中立、短期的な下行圧が残る",
-      "Standard Charteredのアラテリアム強気、Ethereum/Bittensorのポスト量子優先、日本円建て信託型安定資産の税制緩和がポジティブ",
-      "MA20突破をエントリーにしたBUY戦略を[bitflyer]で推奨"
+      "現物価格はMA20を下回り、短期トレンドは中立〜弱気圏に留まる",
+      "SECのトークン化無処分レターは構造的追い風だが即座の価格カタリストには至らない",
+      "RSI 53.66は買われすぎ・売られすぎのいずれも示さず、方向感の欠如を示唆"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "BTC/USDは現値45554.44に対しMA20 49194.69未満でRSI14 50.51と中立、マクロカタリストルーは標準チャーチのArbitrum強気、Ethereum/Bittensorのポスト量子優先、日本円建て信託型安定資産政策を背景にやや強気。MA20突破買いを[bitflyer]で検討。",
+    "excerpt": "BTC/USDは46,876ドルでMA20を下回る膠着状態。SECの証券トークン化レターとBinanceのUSDC建て先物拡大が流動性基盤を強化する一方、テクニカルは上値抵抗を示唆。レンジ相場を想定した厳格なリスク管理が必須。",
     "pair": "BTC/USD",
-    "status": "BUY",
-    "comment": "MA20突破で買い、強気ファンダメンタルズと中立RSIを根拠に",
-    "entry": "49250.00",
-    "tp": "52000.00",
-    "sl": "47800.00",
+    "status": "NEUTRAL",
+    "comment": "価格はMA20を下回り、RSIは中立。レンジ相場を想定し方向性待ち。",
+    "entry": "48500.00",
+    "tp": "46000.00",
+    "sl": "49800.00",
     "reliability": "MEDIUM"
   }
 }

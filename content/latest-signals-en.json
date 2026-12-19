@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "[USD/JPY] UP: AI Detects Support at MA20 as Fundamentals Turn Bullish",
-    "date": "2026-12-19 05:18",
+    "title": "[USD/JPY] UP: Synapse Analysis Holds MA20 Bullish Call as Hawkish Fed Pricing Extends USD Bid",
+    "date": "2026-12-19 12:47",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "tldr_points": [
-      "Price above MA20 with RSI 72 signals bullish momentum",
-      "US Fed rate outlook supports USD strength versus JPY",
-      "Key resistance at 162.00 and 163.00 levels"
+      "USD/JPY trades at 161.50, holding a 0.99-point premium to the MA20 at 160.51 as the broad USD bid extends.",
+      "BMO's two-hike 2027 Fed call and a potential 5.36% yield test keep the US-Japan rate differential wide in the dollar's favor.",
+      "RSI-14 at 69.35 signals stretched momentum; tactical longs are best executed on dips toward the MA20, not at market."
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "USD/JPY above MA20, RSI 72; USD strength from Fed hikes may drive toward 162.00 resistance as risk appetite improves now",
+    "excerpt": "USD/JPY extends above 161.00 as hawkish Fed repricing and broad USD strength keep the MA20 dip-buy thesis intact.",
     "pair": "USD/JPY",
     "status": "BUY",
-    "comment": "USD/JPY is bullish as price sits above MA20 and RSI remains elevated, targeting 162.00 resistance.",
-    "entry": "161.69",
-    "tp": "162.00",
-    "sl": "161.20",
+    "comment": "Intact uptrend above MA20 and widening US-Japan yield differentials favor dip-buying toward 160.75 targeting 162.50.",
+    "entry": "160.75",
+    "tp": "162.50",
+    "sl": "159.85",
     "reliability": "HIGH"
   },
   "STOCKS": {
-    "title": "[S&P 500] UP: MA20 Holds as AI Rally Broadens",
-    "date": "2026-12-19 05:24",
+    "title": "[S&P 500] UP: AI Detects Support at MA20 as Fundamentals Turn Bullish",
+    "date": "2026-12-19 12:49",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
     "prediction_direction": "UP",
-    "recommended_broker": "[]",
+    "recommended_broker": "Goldman Sachs",
     "tldr_points": [
-      "S&P 500 holds above MA20 while RSI(14) cools to neutral.",
-      "AI infrastructure and year-end Santa Claus rally headlines support a tactical upside.",
-      "A pullback to MA20 offers a low-risk long with 7400.00 target and 7120.00 stop."
+      "Price reclaims MA20 on institutional buying pressure, confirming short-term bullish structure.",
+      "Dollar strength and AI-driven Treasury relief support equity flows and sector rotation.",
+      "Key resistance at 7320; risk defined with downside protected by MA20 support."
     ],
     "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "S&P 500 holds above MA20 with RSI neutral; AI headlines and year-end season set up a tactical long.",
+    "excerpt": "S&P 500 rebounds above MA20 on broad institutional buying; AI sector leads gains as dollar streak extends, bias UP with defined risk parameters.",
     "pair": "S&P 500",
     "status": "NEUTRAL",
-    "comment": "S&P 500 holds above MA20 with RSI neutral; AI headlines and year-end season set up a tactical long.",
+    "comment": "S&P 500 rebounds above MA20 on broad institutional buying; AI sector leads gains as dollar streak extends, bias UP with defined risk parameters.",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
   "CRYPTO": {
-    "title": "[BTC/USD] DOWN: AI Flags MA20 Resistance as Stablecoin Tax Easing Fuels Liquidity",
-    "date": "2026-12-19 05:41",
+    "title": "[BTC/USD] UP: AI Detects MA20 Resistance and Crypto Token Catalysts",
+    "date": "2026-12-19 12:54",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
-    "prediction_direction": "DOWN",
+    "prediction_direction": "UP",
     "recommended_broker": "bybit",
     "tldr_points": [
-      "BTC trades below MA20 at 45,554, signaling short‑term weakness.",
-      "Stablecoin tax easing and post‑quantum upgrades boost liquidity but face resistance.",
-      "RSI at 50 shows neutral momentum, supporting a cautious short bias."
+      "BTC below MA20; RSI-14 neutral-bullish; token and derivatives headlines support a MA20 retest.",
+      "Immediate resistance at MA20 49260.7931640625; price trades at 46876.578125.",
+      "Recommendation: buy dip toward MA20 with tight risk; use [bybit]."
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "BTC near MA20 at 45,554 as stablecoin tax easing lifts liquidity; downside bias holds pq upgrades reinforce network now .",
+    "excerpt": "BTC/USD tactical: below MA20, RSI neutral-bullish, token catalysts; bias UP toward MA20 retest with tight risk control.",
     "pair": "BTC/USD",
-    "status": "NEUTRAL",
-    "comment": "BTC near MA20 at 45,554 as stablecoin tax easing lifts liquidity; downside bias holds pq upgrades reinforce network now .",
-    "entry": "---",
-    "tp": "---",
-    "sl": "---",
+    "status": "BUY",
+    "comment": "BTC/USD is below MA20 with RSI-14 at 53.66 and crypto tokenization/d derivatives catalysts support a MA20 retest.",
+    "entry": "46876.578125",
+    "tp": "49260.7931640625",
+    "sl": "46400.000000",
     "reliability": "MEDIUM"
   }
 }
