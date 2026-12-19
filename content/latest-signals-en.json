@@ -1,29 +1,29 @@
 {
   "FX": {
-    "title": "[USD/JPY] UP: MA20 Support Holds as USD Strength Broadens",
-    "date": "2026-12-19 22:50",
+    "title": "Tactical Intelligence: USD/JPY Positioning for Growth Phase",
+    "date": "2026-12-20 04:30",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "tldr_points": [
-      "USD/JPY holds above MA20 with USD strength; RSI neutral-bullish.",
-      "MA20 at 160.50789947509764 is the key support for a tactical long.",
-      "Resistance near 161.500 and stop-loss below 160.000 define risk."
+      "Interest Correlation (Approx): -0.02 (Negative)",
+      "Technical: Driven by Price 161.50 vs MA20 160.51",
+      "Liquidity: Targets based on Upper Band 162.59 / Lower Band 158.42 / Recent High 162.19 / Recent Low 158.66"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "USD/JPY holds above MA20 as USD strength broadens; RSI neutral-bullish, tactical long toward 161.500.",
+    "excerpt": "Today's AI analysis outlines the execution plan for USD/JPY around Price 161.50, RSI(69.35), and MA20(160.51).",
     "pair": "USD/JPY",
     "status": "NEUTRAL",
-    "comment": "USD/JPY holds above MA20 as USD strength broadens; RSI neutral-bullish, tactical long toward 161.500.",
+    "comment": "Today's AI analysis outlines the execution plan for USD/JPY around Price 161.50, RSI(69.35), and MA20(160.51).",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
   "STOCKS": {
-    "title": "S&P 500 Framework: Analyzing Liquidity Zones in Consolidation",
-    "date": "2026-12-19 23:01",
+    "title": "Professional Outlook: S&P 500 Equilibrium and Breakout Triggers",
+    "date": "2026-12-20 04:36",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
     "prediction_direction": "FLAT",
@@ -44,22 +44,22 @@
     "reliability": "MEDIUM"
   },
   "CRYPTO": {
-    "title": "BTC/USD Framework: Analyzing Liquidity Zones in Consolidation",
-    "date": "2026-12-19 23:06",
+    "title": "Professional Outlook: BTC/USD Equilibrium and Breakout Triggers",
+    "date": "2026-12-20 04:38",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "FLAT",
     "recommended_broker": "bybit",
     "tldr_points": [
       "Interest Correlation (Approx): 0.11 (Positive)",
-      "Technical: Driven by Price 47216.69 vs MA20 48564.97",
-      "Liquidity: Targets based on Upper Band 58806.08 / Lower Band 38323.85 / Recent High 61417.13 / Recent Low 40863.93"
+      "Technical: Driven by Price 47018.12 vs MA20 48555.04",
+      "Liquidity: Targets based on Upper Band 58802.04 / Lower Band 38308.04 / Recent High 61417.13 / Recent Low 40863.93"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "Today's AI analysis outlines the execution plan for BTC/USD around Price 47216.69, RSI(61.21), and MA20(48564.97).",
+    "excerpt": "Today's AI analysis outlines the execution plan for BTC/USD around Price 47018.12, RSI(60.80), and MA20(48555.04).",
     "pair": "BTC/USD",
     "status": "NEUTRAL",
-    "comment": "Today's AI analysis outlines the execution plan for BTC/USD around Price 47216.69, RSI(61.21), and MA20(48564.97).",
+    "comment": "Today's AI analysis outlines the execution plan for BTC/USD around Price 47018.12, RSI(60.80), and MA20(48555.04).",
     "entry": "---",
     "tp": "---",
     "sl": "---",
