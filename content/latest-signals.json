@@ -1,29 +1,29 @@
 {
   "FX": {
-    "title": "[USD/JPY] UP: MA20上方維持とドル強勢・リスクオンの整合—RSI過熱を踏まえた押し目買いを推奨",
-    "date": "2026-12-20 23:03",
+    "title": "[USD/JPY] UP: MA20上抜けとRSI69で上値余地あり",
+    "date": "2026-12-21 04:47",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "dmm-fx",
     "tldr_points": [
-      "現値161.50はMA20（160.51）を約99pips上回り、上昇トレンド構造は不変",
-      "RSI(14)69.3と過熱域に接近、高値追いより押し目待ちが合理的",
-      "米株ラリー延長とドル全面高が円売りファンダメンタルズを下支え"
+      "MA20上抜けで上値余地あり",
+      "押し目買いエントリー、TP162.50、SL160.30でリスク管理",
+      "流動性確保とdmm-fx利用でスプレッド最適化"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "USD/JPYは161.50近辺でMA20（160.51）を約100pips上回り、RSI(14)は69.3と過熱域に接近。ドル全面高とリスクオンの継続を踏まえ、高値追いを回避し160.50–160.70への押し目買いを推奨する。",
+    "excerpt": "USD/JPYはMA20上抜け、RSI69で上値余地あり、リスク管理を徹底した押し目買いが有効。流動性確保とスプレッド最適化でエントリータイミングを拡大し、TPは162.50、SLは160.30に設定。",
     "pair": "USD/JPY",
     "status": "BUY",
-    "comment": "MA20上方の上昇トレンドとドル全面高・リスクオンの拡散が整合。RSI69.3の過熱を考慮し押し目買いで対処。",
-    "entry": "160.60",
+    "comment": "MA20上抜け、RSI69で上値余地あり、押し目買いが有効",
+    "entry": "161.30",
     "tp": "162.50",
-    "sl": "159.90",
-    "reliability": "MEDIUM"
+    "sl": "160.30",
+    "reliability": "HIGH"
   },
   "STOCKS": {
-    "title": "戦術的インサイト：S&P 500の均衡状態とブレイク条件の定義",
-    "date": "2026-12-20 23:05",
+    "title": "S&P 500：レンジ圏内での警戒感とプロフェッショナル実行戦略",
+    "date": "2026-12-21 04:50",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
     "prediction_direction": "FLAT",
@@ -44,25 +44,25 @@
     "reliability": "MEDIUM"
   },
   "CRYPTO": {
-    "title": "[BTC/USD] DOWN: MA20を上値抵抗線として短期的な下押し圧力を継続",
-    "date": "2026-12-20 23:18",
+    "title": "[BTC/USD] DOWN: MA20抵抗とRSI51での慎重姿勢",
+    "date": "2026-12-21 04:59",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "DOWN",
     "recommended_broker": "bitflyer",
     "tldr_points": [
-      "現物価格はMA20を下回り、短期トレンドは弱気維持",
-      "RSI(14)は50.21で中立圏、方向感の明確なブレイクアウト待ち",
-      "セキュリティインシデントとトークン化規制が機関資金のリスク選好を抑制"
+      "MA20下値抵抗継続、RSI51で上値限定、セキュリティ/規制リスクが重荷。",
+      "機関向きの下値リスク優位感。",
+      "bitflyer利用でスリッページ抑制の上、エントリー実行推奨。"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "BTC/USDはMA20を下回り、RSIは中立。セキュリティ懸念と規制動向を背景に短期的な下押し圧力が継続する見込み。",
+    "excerpt": "BTC/USDはMA2047922を下回り、RSI51で上値重い展開。セキュリティイベントと規制警戒から下値リスク優位。",
     "pair": "BTC/USD",
     "status": "SELL",
-    "comment": "MA20を上値抵抗線とし、RSIは中立。短期的な下押し圧力が継続する見込み。",
-    "entry": "47800.00",
-    "tp": "45500.00",
-    "sl": "48500.00",
+    "comment": "MA20下値ブレイクを要討ちとするショートポジション。",
+    "entry": "46850.37890625",
+    "tp": "47922.209375",
+    "sl": "47500.00",
     "reliability": "MEDIUM"
   }
 }
