@@ -1,31 +1,31 @@
 [
   {
     "id": "2026-12-20-crypto-ja",
-    "date": "2026-12-20 04:38",
+    "date": "2026-12-20 12:40",
     "title": "戦術的インサイト：BTC/USDの均衡状態とブレイク条件の定義",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "FLAT",
     "recommended_broker": "bitflyer",
-    "excerpt": "本日のAI解析では、BTC/USDの現在価格 47018.12、RSI(60.80)、MA20(48555.04)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "excerpt": "本日のAI解析では、BTC/USDの現在価格 46391.62、RSI(59.42)、MA20(48523.71)を軸に、金利相関と需給帯から実行プランを整理する。",
     "result": "PENDING",
     "locale": "ja"
   },
   {
     "id": "2026-12-20-crypto-en",
-    "date": "2026-12-20 04:38",
+    "date": "2026-12-20 12:40",
     "title": "Professional Outlook: BTC/USD Equilibrium and Breakout Triggers",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "FLAT",
     "recommended_broker": "bybit",
-    "excerpt": "Today's AI analysis outlines the execution plan for BTC/USD around Price 47018.12, RSI(60.80), and MA20(48555.04).",
+    "excerpt": "Today's AI analysis outlines the execution plan for BTC/USD around Price 46391.62, RSI(59.42), and MA20(48523.71).",
     "result": "PENDING",
     "locale": "en"
   },
   {
     "id": "2026-12-20-stocks-ja",
-    "date": "2026-12-20 04:36",
+    "date": "2026-12-20 12:37",
     "title": "戦術的インサイト：S&P 500の均衡状態とブレイク条件の定義",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
@@ -37,31 +37,31 @@
   },
   {
     "id": "2026-12-20-stocks-en",
-    "date": "2026-12-20 04:36",
-    "title": "Professional Outlook: S&P 500 Equilibrium and Breakout Triggers",
+    "date": "2026-12-20 12:37",
+    "title": "[S&P 500] UP: Price Holds Above MA20 as Index Rebalancing Supports Selective Long Bias",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
-    "prediction_direction": "FLAT",
+    "prediction_direction": "UP",
     "recommended_broker": "",
-    "excerpt": "Today's AI analysis outlines the execution plan for S&P 500 around Price 7301.33, RSI(48.02), and MA20(7194.13).",
+    "excerpt": "S&P 500 trades above MA20 with neutral RSI; index inclusions and value rotations support a long bias near 7,301",
     "result": "PENDING",
     "locale": "en"
   },
   {
     "id": "2026-12-20-fx-ja",
-    "date": "2026-12-20 04:30",
-    "title": "[USD/JPY] UP: 米株高と米ドル買いの整合性、MA20押し目買いを検証",
+    "date": "2026-12-20 12:34",
+    "title": "インテリジェンス：USD/JPYの強気相場における利益確定ポイント",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "dmm-fx",
-    "excerpt": "米国株式のリフレと米ドル高がUSD/JPYを下支え。現在価格161.496はMA20 160.508を上回り、短期トレンドは強気。RSI(14)69.35は買われすぎ圏に接近し、押し目買いを推奨。",
+    "excerpt": "本日のAI解析では、USD/JPYの現在価格 161.50、RSI(69.35)、MA20(160.51)を軸に、金利相関と需給帯から実行プランを整理する。",
     "result": "PENDING",
     "locale": "ja"
   },
   {
     "id": "2026-12-20-fx-en",
-    "date": "2026-12-20 04:30",
+    "date": "2026-12-20 12:34",
     "title": "Tactical Intelligence: USD/JPY Positioning for Growth Phase",
     "genre": "FX",
     "target_pair": "USD/JPY",
@@ -152,7 +152,7 @@
     "prediction_direction": "DOWN",
     "recommended_broker": "bitflyer",
     "excerpt": "BTCはMA20から大きく下方に乖離し、テクニカル的な弱含みの展開。日本におけるステーブルコインの税制緩和報道等のファンダメンタルズは存在するものの、短期的にはテクニカル指標の低下と価格の下落トレンドが支配的である。",
-    "result": "PENDING",
+    "result": "MISS",
     "locale": "ja"
   },
   {
@@ -164,7 +164,7 @@
     "prediction_direction": "DOWN",
     "recommended_broker": "bybit",
     "excerpt": "BTC tests MA20 support at $44.8k amid mixed fundamentals and RSI near neutral.",
-    "result": "PENDING",
+    "result": "MISS",
     "locale": "en"
   },
   {
@@ -176,7 +176,7 @@
     "prediction_direction": "DOWN",
     "recommended_broker": "",
     "excerpt": "S&P 500は7220.65でMA20をわずかに上回るも、RSIは43.9と弱含み。トリプルウィッチングと半導体株の退潮が下方リスクを拡大し、MA20割れを売りエントリーのトリガーとする。",
-    "result": "PENDING",
+    "result": "MISS",
     "locale": "ja"
   },
   {
@@ -188,7 +188,7 @@
     "prediction_direction": "FLAT",
     "recommended_broker": "",
     "excerpt": "Today's AI analysis outlines the execution plan for S&P 500 around Price 7220.65, RSI(43.90), and MA20(7190.10).",
-    "result": "PENDING",
+    "result": "MISS",
     "locale": "en"
   },
   {
