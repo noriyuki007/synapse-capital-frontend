@@ -1,7 +1,7 @@
 {
   "FX": {
     "title": "Tactical Intelligence: USD/JPY Positioning for Growth Phase",
-    "date": "2026-12-20 12:34",
+    "date": "2026-12-20 23:03",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
@@ -22,44 +22,44 @@
     "reliability": "MEDIUM"
   },
   "STOCKS": {
-    "title": "[S&P 500] UP: Price Holds Above MA20 as Index Rebalancing Supports Selective Long Bias",
-    "date": "2026-12-20 12:37",
+    "title": "[S&P 500] UP: MA20 Support Holds as Beaten-Down ETFs Signal Rebound",
+    "date": "2026-12-20 23:05",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
     "prediction_direction": "UP",
-    "recommended_broker": "",
+    "recommended_broker": "[]",
     "tldr_points": [
-      "S&P 500 trades above MA20 with neutral RSI",
-      "Index inclusion flows support near-term bid",
-      "Selective value bias underpins measured long setup"
+      "Price is above MA20; RSI-14 is neutral at 48.02.",
+      "Beaten-down ETFs and rate debate support a base-building backdrop.",
+      "Trade the MA20 pullback with defined risk."
     ],
     "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "S&P 500 trades above MA20 with neutral RSI; index inclusions and value rotations support a long bias near 7,301",
+    "excerpt": "S&P 500 holds MA20 support; beaten-down ETFs and rate debate set up a tactical upside.",
     "pair": "S&P 500",
     "status": "BUY",
-    "comment": "Price above MA20 with neutral RSI supports a pullback-long setup into index rebalancing flows.",
-    "entry": "7225.00",
-    "tp": "7450.00",
-    "sl": "7100.00",
+    "comment": "Price is above MA20 with RSI-14 neutral, supporting a tactical buy on a pullback to MA20.",
+    "entry": "7194.131982421875",
+    "tp": "7320.00",
+    "sl": "7180.00",
     "reliability": "MEDIUM"
   },
   "CRYPTO": {
     "title": "Professional Outlook: BTC/USD Equilibrium and Breakout Triggers",
-    "date": "2026-12-20 12:40",
+    "date": "2026-12-20 23:18",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "FLAT",
     "recommended_broker": "bybit",
     "tldr_points": [
       "Interest Correlation (Approx): 0.11 (Positive)",
-      "Technical: Driven by Price 46391.62 vs MA20 48523.71",
-      "Liquidity: Targets based on Upper Band 58794.30 / Lower Band 38253.13 / Recent High 61417.13 / Recent Low 40863.93"
+      "Technical: Driven by Price 46476.13 vs MA20 47903.50",
+      "Liquidity: Targets based on Upper Band 56775.98 / Lower Band 39031.01 / Recent High 61417.13 / Recent Low 40863.93"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "Today's AI analysis outlines the execution plan for BTC/USD around Price 46391.62, RSI(59.42), and MA20(48523.71).",
+    "excerpt": "Today's AI analysis outlines the execution plan for BTC/USD around Price 46476.13, RSI(50.21), and MA20(47903.50).",
     "pair": "BTC/USD",
     "status": "NEUTRAL",
-    "comment": "Today's AI analysis outlines the execution plan for BTC/USD around Price 46391.62, RSI(59.42), and MA20(48523.71).",
+    "comment": "Today's AI analysis outlines the execution plan for BTC/USD around Price 46476.13, RSI(50.21), and MA20(47903.50).",
     "entry": "---",
     "tp": "---",
     "sl": "---",
