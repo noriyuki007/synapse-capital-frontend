@@ -1,29 +1,29 @@
 {
   "FX": {
-    "title": "USD/JPY: AI Analysis Identifies High-Probability Bullish Scenario",
-    "date": "2026-12-21 04:47",
+    "title": "[USD/JPY] UP: Price Holds Above MA20 as BOJ Hike Path Remains Gradual",
+    "date": "2026-12-21 12:52",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "tldr_points": [
-      "Interest Correlation (Approx): -0.02 (Negative)",
-      "Technical: Driven by Price 161.50 vs MA20 160.51",
-      "Liquidity: Targets based on Upper Band 162.59 / Lower Band 158.42 / Recent High 162.19 / Recent Low 158.66"
+      "Price sustains above MA20 at 160.65, supporting short-term bullish structure",
+      "BOJ hiking path is gradual, limiting near-term JPY appreciation pressure",
+      "RSI-14 at 70.44 signals overbought conditions, favoring entries on retracements"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "Today's AI analysis outlines the execution plan for USD/JPY around Price 161.50, RSI(69.35), and MA20(160.51).",
+    "excerpt": "USD/JPY holds above MA20 at 160.65 with RSI at 70.44; bias favors selective longs on dips toward the 20-day average.",
     "pair": "USD/JPY",
-    "status": "NEUTRAL",
-    "comment": "Today's AI analysis outlines the execution plan for USD/JPY around Price 161.50, RSI(69.35), and MA20(160.51).",
-    "entry": "---",
-    "tp": "---",
-    "sl": "---",
+    "status": "BUY",
+    "comment": "Price holds above MA20 with gradual BOJ hikes insufficient to reverse carry demand.",
+    "entry": "160.80",
+    "tp": "163.50",
+    "sl": "159.80",
     "reliability": "MEDIUM"
   },
   "STOCKS": {
     "title": "S&P 500: Range-Bound Cautiousness and Tactical Execution",
-    "date": "2026-12-21 04:50",
+    "date": "2026-12-21 12:57",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
     "prediction_direction": "FLAT",
@@ -45,21 +45,21 @@
   },
   "CRYPTO": {
     "title": "BTC/USD: Range-Bound Cautiousness and Tactical Execution",
-    "date": "2026-12-21 04:59",
+    "date": "2026-12-21 13:00",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "FLAT",
     "recommended_broker": "bybit",
     "tldr_points": [
       "Interest Correlation (Approx): 0.11 (Positive)",
-      "Technical: Driven by Price 46850.38 vs MA20 47922.21",
-      "Liquidity: Targets based on Upper Band 56783.59 / Lower Band 39060.83 / Recent High 61417.13 / Recent Low 40863.93"
+      "Technical: Driven by Price 45535.55 vs MA20 47856.47",
+      "Liquidity: Targets based on Upper Band 56770.68 / Lower Band 38942.25 / Recent High 61417.13 / Recent Low 40863.93"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "Today's AI analysis outlines the execution plan for BTC/USD around Price 46850.38, RSI(51.44), and MA20(47922.21).",
+    "excerpt": "Today's AI analysis outlines the execution plan for BTC/USD around Price 45535.55, RSI(47.38), and MA20(47856.47).",
     "pair": "BTC/USD",
     "status": "NEUTRAL",
-    "comment": "Today's AI analysis outlines the execution plan for BTC/USD around Price 46850.38, RSI(51.44), and MA20(47922.21).",
+    "comment": "Today's AI analysis outlines the execution plan for BTC/USD around Price 45535.55, RSI(47.38), and MA20(47856.47).",
     "entry": "---",
     "tp": "---",
     "sl": "---",
