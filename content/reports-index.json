@@ -1,5 +1,77 @@
 [
   {
+    "id": "2026-12-22-crypto-ja",
+    "date": "2026-12-22 03:02",
+    "title": "警戒アラート：BTC/USDの構造的変化と下落リスクの徹底検証",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "DOWN",
+    "recommended_broker": "bitflyer",
+    "excerpt": "本日のAI解析では、BTC/USDの現在価格 44814.08、RSI(42.11)、MA20(47159.63)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-22-crypto-en",
+    "date": "2026-12-22 03:02",
+    "title": "[BTC/USD] DOWN: Price Below MA20 as HK Regulatory Tightening Offsets Institutional Buying",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "DOWN",
+    "recommended_broker": "bybit",
+    "excerpt": "BTC below MA20, RSI 42; HK regulatory risk weighs, while institutional buying hints at support.",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
+    "id": "2026-12-22-stocks-ja",
+    "date": "2026-12-22 02:47",
+    "title": "[S&P 500] UP: MA20反発とセクター・ファンダメンタルズの整合性確認",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "UP",
+    "recommended_broker": "Interactive Brokers",
+    "excerpt": "S&P 500は現在MA20を上振れ、RSI(14)は中立域。2027年のセクター勝敗は半導体規制と配当王の出方で分散要因。MA20反発をエントリー候補とし、流動性プロバイダーの利用を推奨。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-22-stocks-en",
+    "date": "2026-12-22 02:47",
+    "title": "[S&P 500] UP: MA20 support and fundamental rotation align for upside bias",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "UP",
+    "recommended_broker": "Goldman Sachs",
+    "excerpt": "S&P 500 at 7342 holds above MA20 with neutral RSI 47.13, technical structure tilted upside on fundamental rotation",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
+    "id": "2026-12-22-fx-ja",
+    "date": "2026-12-22 02:33",
+    "title": "USD/JPYの見通し：需給バランスから見る「押し目買い」の優位性",
+    "genre": "FX",
+    "target_pair": "USD/JPY",
+    "prediction_direction": "UP",
+    "recommended_broker": "dmm-fx",
+    "excerpt": "本日のAI解析では、USD/JPYの現在価格 161.65、RSI(69.98)、MA20(160.64)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-22-fx-en",
+    "date": "2026-12-22 02:33",
+    "title": "[USD/JPY] UP: MA20 Support and RSI Momentum Amid AI Demand Rethink",
+    "genre": "FX",
+    "target_pair": "USD/JPY",
+    "prediction_direction": "UP",
+    "recommended_broker": "xm-trading",
+    "excerpt": "USD/JPY holds above MA20 with RSI near 70; buy dip to MA20 amid AI demand re-think.",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
     "id": "2026-12-21-crypto-ja",
     "date": "2026-12-21 13:00",
     "title": "BTC/USD：レンジ圏内での警戒感とプロフェッショナル実行戦略",
