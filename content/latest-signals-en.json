@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "[USD/JPY] UP: MA20 Support and RSI Momentum Amid AI Demand Rethink",
-    "date": "2026-12-22 02:33",
+    "title": "[USD/JPY] UP: Price Above MA20 with RSI Momentum as Rate Divergence Supports Dollar",
+    "date": "2026-12-22 14:27",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "tldr_points": [
-      "USD/JPY holds above MA20 with RSI near 70.",
-      "MA20 is immediate support for a buy-the-dip strategy.",
-      "AI demand re-think and USD slippage create mixed fundamental backdrop."
+      "USD/JPY trades at 161.644 above the 20-day moving average of 160.778, signaling a near-term bullish bias.",
+      "RSI-14 at 61.4 indicates positive momentum without overbought extension, leaving room for further upside.",
+      "Widening U.S.-Japan yield differentials continue to underpin dollar demand despite mixed Asia-Pacific risk sentiment."
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "USD/JPY holds above MA20 with RSI near 70; buy dip to MA20 amid AI demand re-think.",
+    "excerpt": "USD/JPY trades at 161.644 above MA20 160.778 with RSI-14 at 61.4; rate divergence favors upside toward 162.50.",
     "pair": "USD/JPY",
     "status": "NEUTRAL",
-    "comment": "USD/JPY holds above MA20 with RSI near 70; buy dip to MA20 amid AI demand re-think.",
+    "comment": "USD/JPY trades at 161.644 above MA20 160.778 with RSI-14 at 61.4; rate divergence favors upside toward 162.50.",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
   "STOCKS": {
-    "title": "[S&P 500] UP: MA20 support and fundamental rotation align for upside bias",
-    "date": "2026-12-22 02:47",
+    "title": "[S&P 500] UP: Price Holds Above MA20 Amid Santa Rally Hopes",
+    "date": "2026-12-22 14:29",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
     "prediction_direction": "UP",
-    "recommended_broker": "Goldman Sachs",
+    "recommended_broker": "[]",
     "tldr_points": [
-      "Price action holds above MA20 with neutral RSI, technical bias bullish",
-      "Fidelity sector rotation favors quality growth amid chip policy headwinds",
-      "Dividend king resilience and Rubrik momentum support broader market tone"
+      "S&P 500 holds above MA20; RSI neutral at 47.47",
+      "Santa rally hopes mixed; export-control headline is downside risk",
+      "Tactical buy near MA20 7216.07 with TP 7349.16 and SL 7190.00"
     ],
     "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "S&P 500 at 7342 holds above MA20 with neutral RSI 47.13, technical structure tilted upside on fundamental rotation",
+    "excerpt": "S&P 500 holds above MA20 with neutral RSI; tactical buy near 7216, resistance 7349, watch export-control news.",
     "pair": "S&P 500",
     "status": "BUY",
-    "comment": "Price above MA20 with neutral RSI supports upside bias",
-    "entry": "7342.29",
-    "tp": "7450.00",
-    "sl": "7215.73",
+    "comment": "Price holds above MA20 with neutral RSI; tactical long toward 7349.16 with stop below 7216.07.",
+    "entry": "7216.070483398437",
+    "tp": "7349.16015625",
+    "sl": "7190.00000000",
     "reliability": "MEDIUM"
   },
   "CRYPTO": {
-    "title": "[BTC/USD] DOWN: Price Below MA20 as HK Regulatory Tightening Offsets Institutional Buying",
-    "date": "2026-12-22 03:02",
+    "title": "[BTC/USD] DOWN: Price Sub-MA20 with RSI Weakness Amid Regulatory Overhang",
+    "date": "2026-12-22 14:38",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "DOWN",
     "recommended_broker": "bybit",
     "tldr_points": [
-      "BTC trades below MA20 with RSI ~42, indicating neutral-to-bearish momentum.",
-      "Hong Kong’s regulatory crackdown raises short‑term risk‑off pressure on crypto assets.",
-      "Institutional accumulation by firms like Strategy and Arch signals long‑term support despite near‑term volatility."
+      "BTC trades 4.9% below MA20 at $44,850 with RSI-14 at 42.2 signaling bearish momentum",
+      "Regulatory crackdowns (DOJ, Hong Kong) and legislative risk (prediction market ban) weigh on sentiment",
+      "Key support at $42,500 (prior swing low); resistance at MA20 $47,160 caps recovery attempts"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "BTC below MA20, RSI 42; HK regulatory risk weighs, while institutional buying hints at support.",
+    "excerpt": "BTC/USD breaks below MA20 with weakening momentum as regulatory headwinds intensify; bias remains lower toward $42.5K support.",
     "pair": "BTC/USD",
-    "status": "NEUTRAL",
-    "comment": "BTC below MA20, RSI 42; HK regulatory risk weighs, while institutional buying hints at support.",
-    "entry": "---",
-    "tp": "---",
-    "sl": "---",
-    "reliability": "MEDIUM"
+    "status": "SELL",
+    "comment": "Price sub-MA20 with RSI < 45 and regulatory catalysts favoring downside continuation to $42.5K support.",
+    "entry": "46800",
+    "tp": "43200",
+    "sl": "47800",
+    "reliability": "HIGH"
   }
 }
