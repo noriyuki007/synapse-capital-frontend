@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "[USD/JPY] UP: MA20サポート確認と核心PCEイールドの予想通り受容による上昇トレンド維持",
-    "date": "2026-12-24 00:30",
+    "title": "[USD/JPY] UP: MA20支持線を維持し実質利回り上昇がドル買いを下支え",
+    "date": "2026-12-24 06:03",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "dmm-fx",
     "tldr_points": [
-      "米国11月新宅販売の予想下回りと核心PCEの予想通り受容により、USD/JPYの利回り差拡大ペースは一服。",
-      "テクニカルはMA20上回りRSI65付近でモメンタムは維持も過熱感が若干残存。",
-      "戦略方針はMA20押し目買いを中心に162.00目標としたリスク管理型アプローチ。"
+      "現在価格161.816はMA20 160.908を上回り短期トレンドは強気",
+      "米国GDPNowの大幅下振れはドル重しだが、5年TIPS高利落札が実質利回りを支援",
+      "押し目買いを推奨、損切りはMA20明確な下抜けを条件とする"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "米国11月新宅販売の予想下回りと核心PCEの予想通り受容を受け、USD/JPYはテクニカル上値トライの局面にある。",
+    "excerpt": "USD/JPYは161.816でMA20を維持、RSI65.3で強気モメンタムを示す。米国成長鈍化懸念と実質利回り上昇が交錯する中、押し目買い戦略を提示する。",
     "pair": "USD/JPY",
-    "status": "BUY",
-    "comment": "MA20付近の押し目買いを推奨、リスクリワード1:2以上を確保",
-    "entry": "161.84",
-    "tp": "162.50",
-    "sl": "160.80",
-    "reliability": "MEDIUM"
-  },
-  "STOCKS": {
-    "title": "[S&P 500] UP: 価格はMA20を上回り、長期目標値との整合性を確認",
-    "date": "2026-12-24 00:38",
-    "genre": "STOCKS",
-    "target_pair": "S&P 500",
-    "prediction_direction": "UP",
-    "recommended_broker": "",
-    "tldr_points": [
-      "S&P 500はMA20をわずかに上回り、短期的な下値支えを示唆",
-      "RSI(14)は46.5と中立域で、過熱感・売られ過ぎはなし",
-      "MA20付近の押し目を買い場とし、厳格な損切りラインを設定する"
-    ],
-    "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "S&P 500は7324.02001953125でMA20の7220.41298828125を上回り、RSI(14)は46.5の中立域にある。短期的な押し目買いを推奨する戦術的レポート。",
-    "pair": "S&P 500",
     "status": "NEUTRAL",
-    "comment": "S&P 500は7324.02001953125でMA20の7220.41298828125を上回り、RSI(14)は46.5の中立域にある。短期的な押し目買いを推奨する戦術的レポート。",
+    "comment": "USD/JPYは161.816でMA20を維持、RSI65.3で強気モメンタムを示す。米国成長鈍化懸念と実質利回り上昇が交錯する中、押し目買い戦略を提示する。",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
+  "STOCKS": {
+    "title": "[S&P 500] UP: MA20での反発と強気ファンダメンタルズの整合性を確認",
+    "date": "2026-12-24 06:07",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "UP",
+    "recommended_broker": "",
+    "tldr_points": [
+      "S&P 500は現在価格7378.44でMA20 7223.13を上回り短期上向き",
+      "RSI(14)は約49で中立的で上昇確認には注意が必要",
+      "MA20押し目買いと厳格リスク管理を推奨"
+    ],
+    "chart_image": "/images/market-analysis-stocks.png",
+    "excerpt": "S&P 500は現在価格7378.44でMA20 7223.13を上回り、RSI(14)は約49で中立的。Citiのシフト観測やRSPT関連報道、2027年 aggressive buying を考慮し、MA20押し目買いと厳格リスク管理を推奨。",
+    "pair": "S&P 500",
+    "status": "BUY",
+    "comment": "MA20押し目買いで短期上向き、RSI中立、リスク管理付き",
+    "entry": "7223.133984375",
+    "tp": "7500.00",
+    "sl": "7150.00",
+    "reliability": "MEDIUM"
+  },
   "CRYPTO": {
-    "title": "[BTC/USD] UP: MA20付近の支持とポスト量子研究の楽観感が支援",
-    "date": "2026-12-24 00:47",
+    "title": "BTC/USD：レンジ圏内での警戒感とプロフェッショナル実行戦略",
+    "date": "2026-12-24 06:17",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
-    "prediction_direction": "UP",
+    "prediction_direction": "FLAT",
     "recommended_broker": "bitflyer",
     "tldr_points": [
-      "MA20付近の支持で上値余地",
-      "ポスト量子研究の楽観感が投機筋を刺激",
-      "CFTC訴訟リスクは短期変動要因"
+      "金利相関（近似）: 0.11で正相関傾向",
+      "テクニカル: 現在価格 46899.88 と MA20 46330.87 の位置関係が主導",
+      "需給: 上限帯 49673.52 / 下限帯 42988.22 / 直近高値 53516.57 / 直近安値 40863.93 によるターゲット設計"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "BTC/USDはMA20付近で支持を確認し、ポスト量子研究と機関投資家の資金流入が上昇余地を示唆。リスク管理を徹底したロングが合理的。短期的に46500超えが期待できる。",
+    "excerpt": "本日のAI解析では、BTC/USDの現在価格 46899.88、RSI(39.70)、MA20(46330.87)を軸に、金利相関と需給帯から実行プランを整理する。",
     "pair": "BTC/USD",
-    "status": "BUY",
-    "comment": "MA20付近の支持とポスト量子研究の楽観感が価格上昇余地を提供",
-    "entry": "46500",
-    "tp": "46800",
-    "sl": "46200",
-    "reliability": "HIGH"
+    "status": "NEUTRAL",
+    "comment": "本日のAI解析では、BTC/USDの現在価格 46899.88、RSI(39.70)、MA20(46330.87)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "entry": "---",
+    "tp": "---",
+    "sl": "---",
+    "reliability": "MEDIUM"
   }
 }
