@@ -1,5 +1,77 @@
 [
   {
+    "id": "2026-12-24-crypto-ja",
+    "date": "2026-12-24 00:47",
+    "title": "[BTC/USD] UP: MA20付近の支持とポスト量子研究の楽観感が支援",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "UP",
+    "recommended_broker": "bitflyer",
+    "excerpt": "BTC/USDはMA20付近で支持を確認し、ポスト量子研究と機関投資家の資金流入が上昇余地を示唆。リスク管理を徹底したロングが合理的。短期的に46500超えが期待できる。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-24-crypto-en",
+    "date": "2026-12-24 00:47",
+    "title": "BTC/USD: Range-Bound Cautiousness and Tactical Execution",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "FLAT",
+    "recommended_broker": "bybit",
+    "excerpt": "Today's AI analysis outlines the execution plan for BTC/USD around Price 46453.49, RSI(38.69), and MA20(46308.55).",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
+    "id": "2026-12-24-stocks-ja",
+    "date": "2026-12-24 00:38",
+    "title": "[S&P 500] UP: 価格はMA20を上回り、長期目標値との整合性を確認",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "UP",
+    "recommended_broker": "",
+    "excerpt": "S&P 500は7324.02001953125でMA20の7220.41298828125を上回り、RSI(14)は46.5の中立域にある。短期的な押し目買いを推奨する戦術的レポート。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-24-stocks-en",
+    "date": "2026-12-24 00:38",
+    "title": "S&P 500: Range-Bound Cautiousness and Tactical Execution",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "FLAT",
+    "recommended_broker": "",
+    "excerpt": "Today's AI analysis outlines the execution plan for S&P 500 around Price 7324.02, RSI(46.52), and MA20(7220.41).",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
+    "id": "2026-12-24-fx-ja",
+    "date": "2026-12-24 00:30",
+    "title": "[USD/JPY] UP: MA20サポート確認と核心PCEイールドの予想通り受容による上昇トレンド維持",
+    "genre": "FX",
+    "target_pair": "USD/JPY",
+    "prediction_direction": "UP",
+    "recommended_broker": "dmm-fx",
+    "excerpt": "米国11月新宅販売の予想下回りと核心PCEの予想通り受容を受け、USD/JPYはテクニカル上値トライの局面にある。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-24-fx-en",
+    "date": "2026-12-24 00:30",
+    "title": "USD/JPY: AI Analysis Identifies High-Probability Bullish Scenario",
+    "genre": "FX",
+    "target_pair": "USD/JPY",
+    "prediction_direction": "UP",
+    "recommended_broker": "xm-trading",
+    "excerpt": "Today's AI analysis outlines the execution plan for USD/JPY around Price 161.84, RSI(65.56), and MA20(160.91).",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
     "id": "2026-12-23-crypto-ja",
     "date": "2026-12-23 13:53",
     "title": "[BTC/USD] UP: 価格はMA20を上回り、ポスト量子報道と機関流動性の整合性を確認",
@@ -92,7 +164,7 @@
     "prediction_direction": "DOWN",
     "recommended_broker": "bybit",
     "excerpt": "BTC/USD breaks below MA20 with weakening momentum as regulatory headwinds intensify; bias remains lower toward $42.5K support.",
-    "result": "PENDING",
+    "result": "HIT",
     "locale": "en"
   },
   {
@@ -104,7 +176,7 @@
     "prediction_direction": "UP",
     "recommended_broker": "",
     "excerpt": "S&P 500は7349.16でMA20を上回り、RSIは中立圏。サンタクロース相場期待とテクニカル反発を背景に、押し目買いバイアスを維持する。",
-    "result": "PENDING",
+    "result": "HIT",
     "locale": "ja"
   },
   {
@@ -116,7 +188,7 @@
     "prediction_direction": "UP",
     "recommended_broker": "[]",
     "excerpt": "S&P 500 holds above MA20 with neutral RSI; tactical buy near 7216, resistance 7349, watch export-control news.",
-    "result": "PENDING",
+    "result": "HIT",
     "locale": "en"
   },
   {
