@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "[USD/JPY] UP: MA20支持線を維持し実質利回り上昇がドル買いを下支え",
-    "date": "2026-12-24 06:03",
+    "title": "[USD/JPY] UP: MA20での反発と強気ファンダメンタルズの整合性を確認",
+    "date": "2026-12-24 13:48",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "dmm-fx",
     "tldr_points": [
-      "現在価格161.816はMA20 160.908を上回り短期トレンドは強気",
-      "米国GDPNowの大幅下振れはドル重しだが、5年TIPS高利落札が実質利回りを支援",
-      "押し目買いを推奨、損切りはMA20明確な下抜けを条件とする"
+      "USD/JPYは現在価格161.8240、MA20 161.0278を背景に、MA20上抜けとRSI(14) 61.52で中長期バイナリを優位に見る。",
+      "BOJのAI利上げ観測と原油のHouthi影響の低幅評価を、金利・リスク資産の反動と分離する。",
+      "エントリー161.50、TP162.40、SL160.90を設定し、流動性の観点で[dmm-fx]の利用を推奨する。"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "USD/JPYは161.816でMA20を維持、RSI65.3で強気モメンタムを示す。米国成長鈍化懸念と実質利回り上昇が交錯する中、押し目買い戦略を提示する。",
+    "excerpt": "USD/JPYは価格161.824、MA20 161.028、RSI(14) 61.52を背景に、BOJのAI利上げ観測と強気テクニカルで上振れを検討。",
     "pair": "USD/JPY",
-    "status": "NEUTRAL",
-    "comment": "USD/JPYは161.816でMA20を維持、RSI65.3で強気モメンタムを示す。米国成長鈍化懸念と実質利回り上昇が交錯する中、押し目買い戦略を提示する。",
-    "entry": "---",
-    "tp": "---",
-    "sl": "---",
+    "status": "BUY",
+    "comment": "価格がMA20を上抜け、RSI(14) 61.52で上昇余地を確認。",
+    "entry": "161.50",
+    "tp": "162.40",
+    "sl": "160.90",
     "reliability": "MEDIUM"
   },
   "STOCKS": {
-    "title": "[S&P 500] UP: MA20での反発と強気ファンダメンタルズの整合性を確認",
-    "date": "2026-12-24 06:07",
+    "title": "S&P 500：レンジ圏内での警戒感とプロフェッショナル実行戦略",
+    "date": "2026-12-24 14:04",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
-    "prediction_direction": "UP",
+    "prediction_direction": "FLAT",
     "recommended_broker": "",
     "tldr_points": [
-      "S&P 500は現在価格7378.44でMA20 7223.13を上回り短期上向き",
-      "RSI(14)は約49で中立的で上昇確認には注意が必要",
-      "MA20押し目買いと厳格リスク管理を推奨"
+      "金利相関（近似）: 0.53で正相関傾向",
+      "テクニカル: 現在価格 7378.44 と MA20 7228.98 の位置関係が主導",
+      "需給: 上限帯 7542.31 / 下限帯 6915.66 / 直近高値 7427.36 / 直近安値 6885.91 によるターゲット設計"
     ],
     "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "S&P 500は現在価格7378.44でMA20 7223.13を上回り、RSI(14)は約49で中立的。Citiのシフト観測やRSPT関連報道、2027年 aggressive buying を考慮し、MA20押し目買いと厳格リスク管理を推奨。",
+    "excerpt": "本日のAI解析では、S&P 500の現在価格 7378.44、RSI(48.82)、MA20(7228.98)を軸に、金利相関と需給帯から実行プランを整理する。",
     "pair": "S&P 500",
-    "status": "BUY",
-    "comment": "MA20押し目買いで短期上向き、RSI中立、リスク管理付き",
-    "entry": "7223.133984375",
-    "tp": "7500.00",
-    "sl": "7150.00",
-    "reliability": "MEDIUM"
-  },
-  "CRYPTO": {
-    "title": "BTC/USD：レンジ圏内での警戒感とプロフェッショナル実行戦略",
-    "date": "2026-12-24 06:17",
-    "genre": "CRYPTO",
-    "target_pair": "BTC/USD",
-    "prediction_direction": "FLAT",
-    "recommended_broker": "bitflyer",
-    "tldr_points": [
-      "金利相関（近似）: 0.11で正相関傾向",
-      "テクニカル: 現在価格 46899.88 と MA20 46330.87 の位置関係が主導",
-      "需給: 上限帯 49673.52 / 下限帯 42988.22 / 直近高値 53516.57 / 直近安値 40863.93 によるターゲット設計"
-    ],
-    "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "本日のAI解析では、BTC/USDの現在価格 46899.88、RSI(39.70)、MA20(46330.87)を軸に、金利相関と需給帯から実行プランを整理する。",
-    "pair": "BTC/USD",
     "status": "NEUTRAL",
-    "comment": "本日のAI解析では、BTC/USDの現在価格 46899.88、RSI(39.70)、MA20(46330.87)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "comment": "本日のAI解析では、S&P 500の現在価格 7378.44、RSI(48.82)、MA20(7228.98)を軸に、金利相関と需給帯から実行プランを整理する。",
     "entry": "---",
     "tp": "---",
     "sl": "---",
+    "reliability": "MEDIUM"
+  },
+  "CRYPTO": {
+    "title": "[BTC/USD] UP: MA20での反発と強気ファンダメンタルズの整合性を確認",
+    "date": "2026-12-24 14:09",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "UP",
+    "recommended_broker": "bitflyer",
+    "tldr_points": [
+      "短線はMA20上振れ、押し目買い方向を優勢",
+      "RSI低水準と流動性低下リスクが損切り・ポジション管理を制約",
+      "規制トーンは長期リスクとして留意"
+    ],
+    "chart_image": "/images/market-analysis-crypto.png",
+    "excerpt": "BTC/USDは現在価格47136.109375がMA20 46342.6810546875を上振れ、RSI14 40.255069407690286が中立域である一方、暗号資産セグメントへの制裁対象エンティティ向け流入が約32%減の約600億ドルとなったことや、SEC・CFTCの規制再設計を巡る政治的摩擦を考慮すると、押し目買いの長方向バイナリクを提示する。",
+    "pair": "BTC/USD",
+    "status": "BUY",
+    "comment": "価格がMA20を上振れ、RSI低水準で押し目買い。流動性低下リスクを伴う。",
+    "entry": "46342.6810546875",
+    "tp": "48500.000000",
+    "sl": "45800.000000",
     "reliability": "MEDIUM"
   }
 }
