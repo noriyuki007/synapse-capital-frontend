@@ -1,29 +1,29 @@
 {
   "FX": {
-    "title": "USD/JPY: AI Analysis Identifies High-Probability Bullish Scenario",
-    "date": "2026-12-27 13:11",
+    "title": "[USD/JPY] UP: AI Detects Support at MA20 as Fundamentals Turn Bullish",
+    "date": "2026-12-28 00:02",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "tldr_points": [
-      "Interest Correlation (Approx): 0.07 (Positive)",
-      "Technical: Driven by Price 161.81 vs MA20 161.03",
-      "Liquidity: Targets based on Upper Band 162.68 / Lower Band 159.37 / Recent High 162.19 / Recent Low 159.14"
+      "Tokyo core inflation reaffirms BoJ policy divergence, supporting USD/JPY upside.",
+      "Price holds above MA20 with RSI showing intact bullish momentum.",
+      "Key technical pivot at 161.80 with immediate upside risk."
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "Today's AI analysis outlines the execution plan for USD/JPY around Price 161.81, RSI(61.37), and MA20(161.03).",
+    "excerpt": "USD/JPY retains bullish bias with price above MA20 and Japanese inflation keeping BoJ policy divergence intact.",
     "pair": "USD/JPY",
     "status": "NEUTRAL",
-    "comment": "Today's AI analysis outlines the execution plan for USD/JPY around Price 161.81, RSI(61.37), and MA20(161.03).",
+    "comment": "USD/JPY retains bullish bias with price above MA20 and Japanese inflation keeping BoJ policy divergence intact.",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
   "STOCKS": {
-    "title": "S&P 500: AI Analysis Identifies High-Probability Bullish Scenario",
-    "date": "2026-12-27 13:14",
+    "title": "S&P 500 Outlook: Strategic Upside Potential and Risk Evaluation",
+    "date": "2026-12-28 00:14",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
     "prediction_direction": "UP",
@@ -44,22 +44,22 @@
     "reliability": "MEDIUM"
   },
   "CRYPTO": {
-    "title": "[BTC/USD] UP: MA20 Support Holds as Fundamentals Balance Security Risks",
-    "date": "2026-12-27 13:20",
+    "title": "BTC/USD Outlook: Strategic Upside Potential and Risk Evaluation",
+    "date": "2026-12-28 00:20",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "UP",
     "recommended_broker": "bybit",
     "tldr_points": [
-      "BTC/USD holds above MA20, confirming short-term bullish bias.",
-      "RSI-14 at 55.27 indicates neutral-bullish momentum with room to appreciate.",
-      "News flow is mixed: security breaches and exchange losses offset fundamental clarity."
+      "Interest Correlation (Approx): 0.10 (Positive)",
+      "Technical: Driven by Price 49851.66 vs MA20 47136.01",
+      "Liquidity: Targets based on Upper Band 50945.71 / Lower Band 43326.31 / Recent High 51023.45 / Recent Low 42477.93"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "BTC/USD holds above MA20 with RSI 55; strategy long dips to 47013.80, target 52000, stop 45500.",
+    "excerpt": "Today's AI analysis outlines the execution plan for BTC/USD around Price 49851.66, RSI(56.80), and MA20(47136.01).",
     "pair": "BTC/USD",
     "status": "NEUTRAL",
-    "comment": "BTC/USD holds above MA20 with RSI 55; strategy long dips to 47013.80, target 52000, stop 45500.",
+    "comment": "Today's AI analysis outlines the execution plan for BTC/USD around Price 49851.66, RSI(56.80), and MA20(47136.01).",
     "entry": "---",
     "tp": "---",
     "sl": "---",
