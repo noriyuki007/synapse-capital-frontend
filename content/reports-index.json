@@ -1,5 +1,77 @@
 [
   {
+    "id": "2026-12-31-crypto-ja",
+    "date": "2026-12-31 00:55",
+    "title": "[BTC/USD] UP: MA20下支えと強気ファンダメンタルズの整合性",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "UP",
+    "recommended_broker": "bitflyer",
+    "excerpt": "BTC/USDはMA20上方で強気、Satoshi財産高騰とhack損失記録増加がファンダメンタルズを強化。ただしRSI過熱と規制・盗難リスクが残るため、MA20下支えの押し目買い戦略をbitflyerで実行。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-31-crypto-en",
+    "date": "2026-12-31 00:55",
+    "title": "[BTC/USD] UP: AI Detects Support at MA20 as Fundamentals Turn Bullish",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "UP",
+    "recommended_broker": "bybit",
+    "excerpt": "BTC/USD consolidates above MA20, RSI 66, with AI-driven support and reduced hack losses, targeting higher levels.",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
+    "id": "2026-12-31-stocks-ja",
+    "date": "2026-12-31 00:52",
+    "title": "[S&P 500] UP: 価格はMA20を上回りデスクロスは過剰反応の余地あり",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "UP",
+    "recommended_broker": "",
+    "excerpt": "S&P 500はデスクロスを形成したが、歴史的データから即時の崩壊を示唆するものではない。現在価格はMA20を約1.7%上回り、RSIは中立域の55.37で推移している。短期的な押し目買いを推奨し、損切りはMA20割れを厳守する。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-31-stocks-en",
+    "date": "2026-12-31 00:52",
+    "title": "[S&P 500] FLAT: Death Cross Negated by Price Reclaim Above MA20",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "FLAT",
+    "recommended_broker": "[Institutional Prime Broker]",
+    "excerpt": "Death cross forms as S&P 500 holds above MA20; RSI neutral suggests range-bound near-term price action.",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
+    "id": "2026-12-31-fx-ja",
+    "date": "2026-12-31 00:46",
+    "title": "USD/JPYの見通し：需給バランスから見る「押し目買い」の優位性",
+    "genre": "FX",
+    "target_pair": "USD/JPY",
+    "prediction_direction": "UP",
+    "recommended_broker": "dmm-fx",
+    "excerpt": "本日のAI解析では、USD/JPYの現在価格 162.30、RSI(70.20)、MA20(161.44)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2026-12-31-fx-en",
+    "date": "2026-12-31 00:46",
+    "title": "USD/JPY Outlook: Strategic Upside Potential and Risk Evaluation",
+    "genre": "FX",
+    "target_pair": "USD/JPY",
+    "prediction_direction": "UP",
+    "recommended_broker": "xm-trading",
+    "excerpt": "Today's AI analysis outlines the execution plan for USD/JPY around Price 162.30, RSI(70.20), and MA20(161.44).",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
     "id": "2026-12-30-crypto-ja",
     "date": "2026-12-30 13:58",
     "title": "BTC/USD：AI解析が示す上昇シナリオと戦略的リスク管理",
@@ -128,7 +200,7 @@
     "prediction_direction": "UP",
     "recommended_broker": "dmm-fx",
     "excerpt": "USD/JPYはMA20上方で推移し、原油高と根強い円安圧力が支える一方、RSI78超の過熱感が押し目形成を促す。161円台前半の押し目買いを想定。",
-    "result": "PENDING",
+    "result": "HIT",
     "locale": "ja"
   },
   {
@@ -140,7 +212,7 @@
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "excerpt": "Today's AI analysis outlines the execution plan for USD/JPY around Price 162.73, RSI(78.82), and MA20(161.32).",
-    "result": "PENDING",
+    "result": "HIT",
     "locale": "en"
   },
   {

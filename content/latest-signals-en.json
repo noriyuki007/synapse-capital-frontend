@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "USD/JPY: AI Analysis Identifies High-Probability Bullish Scenario",
-    "date": "2026-12-30 13:52",
+    "title": "USD/JPY Outlook: Strategic Upside Potential and Risk Evaluation",
+    "date": "2026-12-31 00:46",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "tldr_points": [
-      "Interest Correlation (Approx): -0.07 (Negative)",
-      "Technical: Driven by Price 162.16 vs MA20 161.44",
-      "Liquidity: Targets based on Upper Band 162.65 / Lower Band 160.23 / Recent High 162.90 / Recent Low 160.15"
+      "Interest Correlation (Approx): -0.08 (Negative)",
+      "Technical: Driven by Price 162.30 vs MA20 161.44",
+      "Liquidity: Targets based on Upper Band 162.67 / Lower Band 160.22 / Recent High 162.90 / Recent Low 160.15"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "Today's AI analysis outlines the execution plan for USD/JPY around Price 162.16, RSI(67.67), and MA20(161.44).",
+    "excerpt": "Today's AI analysis outlines the execution plan for USD/JPY around Price 162.30, RSI(70.20), and MA20(161.44).",
     "pair": "USD/JPY",
     "status": "NEUTRAL",
-    "comment": "Today's AI analysis outlines the execution plan for USD/JPY around Price 162.16, RSI(67.67), and MA20(161.44).",
+    "comment": "Today's AI analysis outlines the execution plan for USD/JPY around Price 162.30, RSI(70.20), and MA20(161.44).",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
   "STOCKS": {
-    "title": "[S&P 500] UP: MA20 Support and Semiconductor Leadership Offset Death-Cross Caution",
-    "date": "2026-12-30 13:53",
+    "title": "[S&P 500] FLAT: Death Cross Negated by Price Reclaim Above MA20",
+    "date": "2026-12-31 00:52",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
-    "prediction_direction": "UP",
-    "recommended_broker": "[]",
+    "prediction_direction": "FLAT",
+    "recommended_broker": "[Institutional Prime Broker]",
     "tldr_points": [
-      "S&P 500 trades above MA20 with RSI above 50",
-      "Fed minutes and death-cross headlines cap near-term upside",
-      "Semiconductor leadership supports tactical constructive bias"
+      "S&P 500 formed a death cross but price remains above the 20-day moving average.",
+      "RSI-14 at 55.37 indicates neutral momentum without overbought or oversold extremes.",
+      "Macro headlines present idiosyncratic risks but no broad-based fundamental catalyst to override technical equilibrium."
     ],
     "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "S&P 500 holds above MA20 with RSI 56.5; Fed minutes and death-cross caution cap upside.",
+    "excerpt": "Death cross forms as S&P 500 holds above MA20; RSI neutral suggests range-bound near-term price action.",
     "pair": "S&P 500",
-    "status": "BUY",
-    "comment": "Price holds above MA20 and RSI above 50; Fed minutes are the key near-term catalyst.",
-    "entry": "7393.40",
-    "tp": "7525.00",
-    "sl": "7235.00",
+    "status": "NEUTRAL",
+    "comment": "Death cross forms as S&P 500 holds above MA20; RSI neutral suggests range-bound near-term price action.",
+    "entry": "---",
+    "tp": "---",
+    "sl": "---",
     "reliability": "MEDIUM"
   },
   "CRYPTO": {
-    "title": "[BTC/USD] UP: AI Detects Support at MA20 as Regulatory Overhang Stays Idiosyncratic",
-    "date": "2026-12-30 13:58",
+    "title": "[BTC/USD] UP: AI Detects Support at MA20 as Fundamentals Turn Bullish",
+    "date": "2026-12-31 00:55",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "UP",
     "recommended_broker": "bybit",
     "tldr_points": [
-      "BTC holds a 1.8% premium to the 20-day moving average with RSI at 63, confirming an intact bullish trend",
-      "US regulatory and enforcement headlines are venue-specific and do not impair BTC spot market access",
-      "South Korea's institutional blockchain easing provides an asymmetric Asia-session demand impulse"
+      "Price holds above MA20 with bullish momentum",
+      "RSI at 66 suggests room to rise before overbought",
+      "Institutional flow and reduced hack losses support upside"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "BTC/USD trades above its MA20 with RSI at 63; pullback-to-support setup favors upside continuation.",
+    "excerpt": "BTC/USD consolidates above MA20, RSI 66, with AI-driven support and reduced hack losses, targeting higher levels.",
     "pair": "BTC/USD",
     "status": "BUY",
-    "comment": "Price holds a 1.8% premium to a rising MA20 with RSI at 63, and regulatory headlines are venue-specific rather than BTC-structural.",
-    "entry": "47650.00",
-    "tp": "49500.00",
-    "sl": "46450.00",
-    "reliability": "MEDIUM"
+    "comment": "AI detects support at MA20 as fundamentals turn bullish",
+    "entry": "48500",
+    "tp": "49500",
+    "sl": "47000",
+    "reliability": "HIGH"
   }
 }
