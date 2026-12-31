@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "[USD/JPY] UP: MA20付近での反発と強気なファンダメンタルズ・テクニカルの整合性を確認",
-    "date": "2027-01-01 00:58",
+    "title": "USD/JPYの見通し：需給バランスから見る「押し目買い」の優位性",
+    "date": "2027-01-01 06:45",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "dmm-fx",
     "tldr_points": [
-      "MA20上抜けとRSI74で上値余地あり",
-      "中東リスクと油価上昇がUSDを支援",
-      "米失業保険申請減少でリスクオンムード"
+      "金利相関（近似）: -0.06で負相関傾向",
+      "テクニカル: 現在価格 162.94 と MA20 161.58 の位置関係が主導",
+      "需給: 上限帯 162.99 / 下限帯 160.17 / 直近高値 162.99 / 直近安値 160.15 によるターゲット設計"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "162.77付近でMA20上抜け、RSI74が過熱但仍保持上値余地。中東リスクと油価上昇がUSDを支援し、流動性確保のためdmm-fxを活用し、リスク管理を徹底してください。本日のトレードはリスク管理を徹底してください。",
+    "excerpt": "本日のAI解析では、USD/JPYの現在価格 162.94、RSI(75.61)、MA20(161.58)を軸に、金利相関と需給帯から実行プランを整理する。",
     "pair": "USD/JPY",
     "status": "NEUTRAL",
-    "comment": "162.77付近でMA20上抜け、RSI74が過熱但仍保持上値余地。中東リスクと油価上昇がUSDを支援し、流動性確保のためdmm-fxを活用し、リスク管理を徹底してください。本日のトレードはリスク管理を徹底してください。",
+    "comment": "本日のAI解析では、USD/JPYの現在価格 162.94、RSI(75.61)、MA20(161.58)を軸に、金利相関と需給帯から実行プランを整理する。",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
   "STOCKS": {
-    "title": "[S&P 500] UP: MA20サポート確認と強気ファンダメンタルズの整合性を確認",
-    "date": "2027-01-01 01:06",
+    "title": "[S&P 500] UP: MA20 support and bullish momentum alignment",
+    "date": "2027-01-01 06:55",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
     "prediction_direction": "UP",
-    "recommended_broker": "SBI証券",
+    "recommended_broker": "",
     "tldr_points": [
-      "S&P 500は7257ラウンドでMA20を挟んだ攻防が継続し、押し目買いの戦略的窓が開いている",
-      "ファンダメンタルズは利下げ期待と企業収益の選択的減速を織り込み、大型銘柄の耐性が際立つ",
-      "トレード戦略は厳格なリスク管理の下でMA20付近のエントリーを推奨する"
+      "S&P 500 trades above MA20 with RSI(14) at 61.4, indicating short-term bullish momentum.",
+      "Geopolitical risks and rate concerns are offset by a year-end higher finish despite weekly and monthly drops.",
+      "Tactical bias is long with a pullback entry to MA20, TP 7400, SL 7200."
     ],
     "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "S&P 500は7257水準でMA20を挟んだ攻防が継続。押し目買いの戦略的窓が開いている。",
+    "excerpt": "S&P 500 holds above MA20 with RSI(14) 61.4; geopolitics and rate concerns pressure. Plan: MA20 pullback, TP 7400, SL 7200.",
     "pair": "S&P 500",
     "status": "BUY",
-    "comment": "MA20近傍での反発基調とファンダ分整合性からロング志向",
-    "entry": "7240.00",
-    "tp": "7350.00",
+    "comment": "価格がMA20を上回りRSI(14)が61.4で中立強気、マクロリスクは限定懸念、MA20乖離売りで押し目買い。",
+    "entry": "7239.477490234375",
+    "tp": "7400.00",
     "sl": "7200.00",
     "reliability": "MEDIUM"
   },
   "CRYPTO": {
-    "title": "[BTC/USD] UP: MA20上方維持とセキュリティ・量子リスクを織り込む強気地合い",
-    "date": "2027-01-01 01:12",
+    "title": "BTC/USDの見通し：需給バランスから見る「押し目買い」の優位性",
+    "date": "2027-01-01 07:02",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "UP",
     "recommended_broker": "bitflyer",
     "tldr_points": [
-      "BTC/USDはMA20を約4.5%上回り、中期の強気構造を維持。",
-      "AndroidVPNによる秘密鍵窃取やBittensor事案は個別リスクだが、制度・流動性面の追い風は継続。",
-      "RSIは65台で過熱感は限定的。49,000近傍の押し目買いを優先する。"
+      "金利相関（近似）: 0.15で正相関傾向",
+      "テクニカル: 現在価格 49386.78 と MA20 47345.20 の位置関係が主導",
+      "需給: 上限帯 51218.24 / 下限帯 43472.16 / 直近高値 51566.57 / 直近安値 42477.93 によるターゲット設計"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "BTC/USDはMA20上方で強気構造を維持。セキュリティ事案と量子移行リスクは尾部リスクだが、流動性と中期回復観測が下支え。49,000近傍の押し目買いを優先する。",
+    "excerpt": "本日のAI解析では、BTC/USDの現在価格 49386.78、RSI(64.93)、MA20(47345.20)を軸に、金利相関と需給帯から実行プランを整理する。",
     "pair": "BTC/USD",
-    "status": "BUY",
-    "comment": "MA20上方維持とRSI65台の余地を背景に、押し目買い優位。セキュリティ・量子リスクは損切りで管理。",
-    "entry": "49000.00",
-    "tp": "51800.00",
-    "sl": "47900.00",
+    "status": "NEUTRAL",
+    "comment": "本日のAI解析では、BTC/USDの現在価格 49386.78、RSI(64.93)、MA20(47345.20)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "entry": "---",
+    "tp": "---",
+    "sl": "---",
     "reliability": "MEDIUM"
   }
 }

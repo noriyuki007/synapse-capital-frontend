@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "USD/JPY Outlook: Strategic Upside Potential and Risk Evaluation",
-    "date": "2027-01-01 00:58",
+    "title": "[USD/JPY] UP: AI Detects Momentum Breakout Above Key Resistance as Fed Divergence Persists",
+    "date": "2027-01-01 06:45",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "xm-trading",
     "tldr_points": [
-      "Interest Correlation (Approx): -0.10 (Negative)",
-      "Technical: Driven by Price 162.77 vs MA20 161.57",
-      "Liquidity: Targets based on Upper Band 162.95 / Lower Band 160.19 / Recent High 162.90 / Recent Low 160.15"
+      "Bullish momentum sustained above MA20 with US yield support",
+      "Extreme RSI overbought conditions warrant dip-entry caution",
+      "Key resistance at 163.60, support at MA20 161.58"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "Today's AI analysis outlines the execution plan for USD/JPY around Price 162.77, RSI(74.36), and MA20(161.57).",
+    "excerpt": "USD/JPY above MA20 on surging yields and resilient jobs, RSI 75.61 overbought signals pullback risk amid Fed divergence",
     "pair": "USD/JPY",
     "status": "NEUTRAL",
-    "comment": "Today's AI analysis outlines the execution plan for USD/JPY around Price 162.77, RSI(74.36), and MA20(161.57).",
+    "comment": "USD/JPY above MA20 on surging yields and resilient jobs, RSI 75.61 overbought signals pullback risk amid Fed divergence",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
   "STOCKS": {
-    "title": "[S&P 500] UP: MA20 Support Confirmed, RSI Indicates Bullish Momentum",
-    "date": "2027-01-01 01:06",
+    "title": "[S&P 500] FLAT: AI detects support at MA20 as fundamentals turn neutral amid geopolitical risk",
+    "date": "2027-01-01 06:55",
     "genre": "STOCKS",
     "target_pair": "S&P 500",
-    "prediction_direction": "UP",
-    "recommended_broker": "Interactive Brokers",
+    "prediction_direction": "FLAT",
+    "recommended_broker": "",
     "tldr_points": [
-      "S&P 500 trades above MA20 with RSI 61, confirming bullish momentum amid resilient fundamentals and technicals.",
-      "Fundamentally, valuation compression and lack of forced selling support upside potential.",
-      "Technical outlook shows strong support at the 20-day moving average and a breakout target near 7325."
+      "S&P 500 near MA20, RSI moderate; geopolitical risk and rate concerns weigh, AI sees supportive setup.",
+      "Price sits just above MA20 with moderate RSI, indicating modest upward pressure.",
+      "Geopolitical tensions and rising rate concerns create short‑term headwinds."
     ],
     "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "S&P 500 trades above MA20 with RSI 61, confirming bullish momentum amid resilient fundamentals and technicals.",
+    "excerpt": "S&P 500 near MA20, RSI moderate; geopolitical risk and rate concerns weigh, AI sees supportive setup.",
     "pair": "S&P 500",
     "status": "NEUTRAL",
-    "comment": "S&P 500 trades above MA20 with RSI 61, confirming bullish momentum amid resilient fundamentals and technicals.",
-    "entry": "---",
-    "tp": "---",
-    "sl": "---",
+    "comment": "AI detects support at MA20 with moderate RSI amid geopolitical and rate headwinds.",
+    "entry": "7240.00",
+    "tp": "7300.00",
+    "sl": "7200.00",
     "reliability": "MEDIUM"
   },
   "CRYPTO": {
-    "title": "BTC/USD Outlook: Strategic Upside Potential and Risk Evaluation",
-    "date": "2027-01-01 01:12",
+    "title": "[BTC/USD] UP: Price Holds Above MA20 as CryptoQuant Projects $99K Target",
+    "date": "2027-01-01 07:02",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
     "prediction_direction": "UP",
     "recommended_broker": "bybit",
     "tldr_points": [
-      "Interest Correlation (Approx): 0.15 (Positive)",
-      "Technical: Driven by Price 49485.40 vs MA20 47350.13",
-      "Liquidity: Targets based on Upper Band 51234.34 / Lower Band 43465.91 / Recent High 51566.57 / Recent Low 42477.93"
+      "BTC trades 4.3% above rising MA20 with RSI at 64.9 signaling sustained momentum",
+      "CryptoQuant models $99K target by 2027 contingent on Fed easing and quantum resistance",
+      "Regulatory noise around Polymarket and security exploits create headline risk but structural bid persists"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "Today's AI analysis outlines the execution plan for BTC/USD around Price 49485.40, RSI(65.34), and MA20(47350.13).",
+    "excerpt": "BTC holds firm above MA20 at $49.4K; AI models favor continuation toward $52K resistance zone.",
     "pair": "BTC/USD",
-    "status": "NEUTRAL",
-    "comment": "Today's AI analysis outlines the execution plan for BTC/USD around Price 49485.40, RSI(65.34), and MA20(47350.13).",
-    "entry": "---",
-    "tp": "---",
-    "sl": "---",
+    "status": "BUY",
+    "comment": "Price above MA20 with bullish RSI and supportive macro; dip-buy toward 48K favored.",
+    "entry": "48000",
+    "tp": "52150",
+    "sl": "46100",
     "reliability": "MEDIUM"
   }
 }
