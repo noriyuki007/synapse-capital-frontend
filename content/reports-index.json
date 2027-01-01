@@ -1,5 +1,77 @@
 [
   {
+    "id": "2027-01-02-crypto-ja",
+    "date": "2027-01-02 01:25",
+    "title": "[BTC/USD] UP: MA20での反発と強気ファンダメンタルズの整合性を確認",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "UP",
+    "recommended_broker": "bitflyer",
+    "excerpt": "BTC/USDはMA20上抜けと強気ファンダメンタルズを背景に、押し目買い戦略を検討する。CryptoQuantの2027年99,000ドル目標、VC縮小、規制動きを統合しつつ、流動性とリスク管理を優先する。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2027-01-02-crypto-en",
+    "date": "2027-01-02 01:25",
+    "title": "[BTC/USD] UP: AI Detects Support at MA20 as Fundamentals Turn Bullish",
+    "genre": "CRYPTO",
+    "target_pair": "BTC/USD",
+    "prediction_direction": "UP",
+    "recommended_broker": "bybit",
+    "excerpt": "BTC/USD bullish above MA20, RSI 61.5, targeting $51k as fundamentals turn positive.",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
+    "id": "2027-01-02-stocks-ja",
+    "date": "2027-01-02 01:23",
+    "title": "インテリジェンス：S&P 500の強気相場における利益確定ポイント",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "UP",
+    "recommended_broker": "",
+    "excerpt": "本日のAI解析では、S&P 500の現在価格 7265.61、RSI(61.44)、MA20(7239.48)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2027-01-02-stocks-en",
+    "date": "2027-01-02 01:23",
+    "title": "[S&P 500] UP: Price holds above MA20 with moderate RSI as fundamentals improve",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "UP",
+    "recommended_broker": "Interactive Brokers",
+    "excerpt": "S&P 500 holds above MA20, RSI 61, fundamentals improving; consider a long bias with tight risk.",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
+    "id": "2027-01-02-fx-ja",
+    "date": "2027-01-02 01:21",
+    "title": "[USD/JPY] UP: MA20での反発とドル高ファンダメンタルズの整合性を確認",
+    "genre": "FX",
+    "target_pair": "USD/JPY",
+    "prediction_direction": "UP",
+    "recommended_broker": "dmm-fx",
+    "excerpt": "2026年のドル圧勝を牽引したインフレ再燃と利回り急騰は2027年も継続し、USD/JPYはMA20上方でドル高基調を維持。株価調整リスクはSL管理で対処し、押し目買いが優位と判断する。",
+    "result": "PENDING",
+    "locale": "ja"
+  },
+  {
+    "id": "2027-01-02-fx-en",
+    "date": "2027-01-02 01:21",
+    "title": "[USD/JPY] UP: Yield Surge and Dollar Strength Support MA20 Bounce",
+    "genre": "FX",
+    "target_pair": "USD/JPY",
+    "prediction_direction": "UP",
+    "recommended_broker": "xm-trading",
+    "excerpt": "USD/JPY trends upward as U.S. yield surge and dollar strength outweigh risks, with price supported above the 20-day moving average.",
+    "result": "PENDING",
+    "locale": "en"
+  },
+  {
     "id": "2027-01-01-crypto-ja",
     "date": "2027-01-01 14:23",
     "title": "BTC/USDの見通し：需給バランスから見る「押し目買い」の優位性",
