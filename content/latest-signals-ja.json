@@ -1,68 +1,68 @@
 {
   "FX": {
-    "title": "[USD/JPY] UP: MA20での反発とドル高ファンダメンタルズの整合性を確認",
-    "date": "2027-01-02 01:21",
+    "title": "[USD/JPY] UP: MA20での反発と強気ファンダメンタルズの整合性を確認",
+    "date": "2027-01-02 13:46",
     "genre": "FX",
     "target_pair": "USD/JPY",
     "prediction_direction": "UP",
     "recommended_broker": "dmm-fx",
     "tldr_points": [
-      "2026年はインフレ再燃・利回り急騰・AIモメンタム失速の年で、ドルがFX市場の圧勝者となった",
-      "USD/JPY現値162.55はMA20（161.65）を上回りRSI(14)64.7の上昇モメンタムが継続",
-      "株価調整に伴う押し目はMA20水準までの買い場と判断し、押し目買い戦略を推奨"
+      "MA20上抜けで上昇トレンドが継続",
+      "RSI67.9で過熱感ありもリスク低",
+      "地政学リスクは短期的背景、資金流入が支え"
     ],
     "chart_image": "/images/market-analysis-fx.png",
-    "excerpt": "2026年のドル圧勝を牽引したインフレ再燃と利回り急騰は2027年も継続し、USD/JPYはMA20上方でドル高基調を維持。株価調整リスクはSL管理で対処し、押し目買いが優位と判断する。",
+    "excerpt": "USD/JPYはMA20上抜け、RSI67.9で上昇トレンドが維持、地政学リスクは一時的背景、流動性確保の[dmm-fx]を活用したポジションで短期的利益を狙う。",
     "pair": "USD/JPY",
-    "status": "BUY",
-    "comment": "ドル高基調とMA20上方テクニカル構造の整合、押し目買い戦略が優位",
-    "entry": "161.80",
-    "tp": "164.50",
-    "sl": "160.90",
-    "reliability": "MEDIUM"
-  },
-  "STOCKS": {
-    "title": "インテリジェンス：S&P 500の強気相場における利益確定ポイント",
-    "date": "2027-01-02 01:23",
-    "genre": "STOCKS",
-    "target_pair": "S&P 500",
-    "prediction_direction": "UP",
-    "recommended_broker": "",
-    "tldr_points": [
-      "金利相関（近似）: 0.46で正相関傾向",
-      "テクニカル: 現在価格 7265.61 と MA20 7239.48 の位置関係が主導",
-      "需給: 上限帯 7563.68 / 下限帯 6915.28 / 直近高値 7436.59 / 直近安値 6885.91 によるターゲット設計"
-    ],
-    "chart_image": "/images/market-analysis-stocks.png",
-    "excerpt": "本日のAI解析では、S&P 500の現在価格 7265.61、RSI(61.44)、MA20(7239.48)を軸に、金利相関と需給帯から実行プランを整理する。",
-    "pair": "S&P 500",
     "status": "NEUTRAL",
-    "comment": "本日のAI解析では、S&P 500の現在価格 7265.61、RSI(61.44)、MA20(7239.48)を軸に、金利相関と需給帯から実行プランを整理する。",
+    "comment": "USD/JPYはMA20上抜け、RSI67.9で上昇トレンドが維持、地政学リスクは一時的背景、流動性確保の[dmm-fx]を活用したポジションで短期的利益を狙う。",
     "entry": "---",
     "tp": "---",
     "sl": "---",
     "reliability": "MEDIUM"
   },
+  "STOCKS": {
+    "title": "[S&P 500] UP: 1941年以来の4カ月連落後のMA20回復とRSI 61.4のモメンタム回復を確認",
+    "date": "2027-01-02 13:53",
+    "genre": "STOCKS",
+    "target_pair": "S&P 500",
+    "prediction_direction": "UP",
+    "recommended_broker": "",
+    "tldr_points": [
+      "S&P 500は1941年以来となる4カ月連続下落を消化し、年初にMA20（7,239）を回復、7,265.61で推移",
+      "RSI(14) 61.44は強気モメンタム域を維持しつつ過熱手前にあり、押し目買いの継続と整合",
+      "7,255-7,270で50%・押し目7,242-7,248で50%の2段階ロング。TP 7,350/7,400、SL 7,205"
+    ],
+    "chart_image": "/images/market-analysis-stocks.png",
+    "excerpt": "S&P 500は1941年以来となる4カ月連続下落を消化し、年初にMA20（7,239）を回復、7,265.61で推移。RSI 61.44のモメンタム回復と歴史的均值回帰を根拠に、TP 7,400・SL 7,205のロング戦略を提示する。",
+    "pair": "S&P 500",
+    "status": "BUY",
+    "comment": "1941年以来の4カ月連落後にMA20（7,239）を回復、RSI 61.4のモメンタム回復と歴史的均值回帰を根拠にロング。",
+    "entry": "7260.00",
+    "tp": "7400.00",
+    "sl": "7205.00",
+    "reliability": "MEDIUM"
+  },
   "CRYPTO": {
-    "title": "[BTC/USD] UP: MA20での反発と強気ファンダメンタルズの整合性を確認",
-    "date": "2027-01-02 01:25",
+    "title": "[BTC/USD] FLAT: MA20上値とRSI50付近の横ばいが根拠",
+    "date": "2027-01-02 13:58",
     "genre": "CRYPTO",
     "target_pair": "BTC/USD",
-    "prediction_direction": "UP",
+    "prediction_direction": "FLAT",
     "recommended_broker": "bitflyer",
     "tldr_points": [
-      "BTC/USDはMA20（47417.28）を上振れし、RSI(14) 61.5で中長期強気を優先",
-      "CryptoQuantの2027年99,000ドル目標、VC縮小、規制動きを統合",
-      "押し目買い時は[bitflyer]の流動性を利用推奨"
+      "価格はMA20下値で横ばい",
+      "RSI50付近で過剰な投機感は低",
+      "規制不確実性がリスク要因"
     ],
     "chart_image": "/images/market-analysis-crypto.png",
-    "excerpt": "BTC/USDはMA20上抜けと強気ファンダメンタルズを背景に、押し目買い戦略を検討する。CryptoQuantの2027年99,000ドル目標、VC縮小、規制動きを統合しつつ、流動性とリスク管理を優先する。",
+    "excerpt": "BTC/USDはMA20下値で横ばい、RSI50付近にとどまり規制リスクが背後に。流動性確保とリスク管理を徹底し、bitflyerでポジション構築を推奨。",
     "pair": "BTC/USD",
-    "status": "BUY",
-    "comment": "MA20上抜けと強気ファンダメンタルズを背景に押し目買い",
-    "entry": "47417.28",
-    "tp": "50500.00",
-    "sl": "46000.00",
+    "status": "NEUTRAL",
+    "comment": "BTC/USDはMA20下値で横ばい、RSI50付近にとどまり規制リスクが背後に。流動性確保とリスク管理を徹底し、bitflyerでポジション構築を推奨。",
+    "entry": "---",
+    "tp": "---",
+    "sl": "---",
     "reliability": "MEDIUM"
   }
 }
